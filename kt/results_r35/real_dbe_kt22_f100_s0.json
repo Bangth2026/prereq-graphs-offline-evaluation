@@ -1,0 +1,41 @@
+{
+ "corpus": "dbe_kt22",
+ "frac": 1.0,
+ "sub": 0,
+ "K": 59,
+ "learners": 774,
+ "authored_edges": 100,
+ "auc_all_pairs_T": 0.6257625466948188,
+ "auc_all_pairs_residual": 0.6152054572031832,
+ "auc_all_pairs_transition": 0.581362676628228,
+ "transition": {
+  "candidates": 165,
+  "authored_in_candidates": 19,
+  "auc_T": 0.6257309941520467,
+  "auc_residual": 0.5471491228070176,
+  "auc_transition": 0.7569444444444443,
+  "ng_select": {
+   "selected": 1,
+   "tp": 1,
+   "precision": 1.0,
+   "recall": 0.01,
+   "f1": 0.019801980198019802
+  },
+  "top_transition": {
+   "selected": 1,
+   "tp": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "top_T": {
+   "selected": 1,
+   "tp": 1,
+   "precision": 1.0,
+   "recall": 0.01,
+   "f1": 0.019801980198019802
+  },
+  "random_precision_mean": 0.125
+ },
+ "seconds": 3.0
+}

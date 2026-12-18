@@ -1,0 +1,22 @@
+PA-PFA eta all [0.242 0.129] outside [0.259 0.008]
+Traceback (most recent call last):
+  File "D:\Reseach.26\ComEDU121226\kt-null-graph-controls\kt\src\r39_tau.py", line 14, in <module>
+    exec(compile(s, 'r33_ladder.py (tau %s)' % TAU, 'exec'), {'__name__': '__main__', '__file__': os.path.join(HERE, 'r33_ladder.py')})
+  File "r33_ladder.py (tau 0.65)", line 99, in <module>
+  File "r33_ladder.py (tau 0.65)", line 83, in model_scores
+  File "C:\Users\Truong Hai Bang\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\home\claude\kt\src\r32_gkt.py", line 55, in gkt_scores
+    hn = m.cell(msg.reshape(B * K, d), h.reshape(B * K, d)).reshape(B, K, d); h = torch.where(upd.unsqueeze(2), hn, h)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Truong Hai Bang\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Truong Hai Bang\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Truong Hai Bang\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\rnn.py", line 1865, in forward
+    ret = _VF.gru_cell(
+          ^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 724992 bytes.

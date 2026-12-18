@@ -1,0 +1,26 @@
+{
+ "corpus": "junyi",
+ "frac": 1.0,
+ "sub": 0,
+ "K": 691,
+ "learners": 4197,
+ "authored_edges": 809,
+ "auc_all_pairs_T": 0.5390236820305228,
+ "auc_all_pairs_residual": 0.5659617663832263,
+ "auc_all_pairs_transition": 0.5876170128777031,
+ "transition": {
+  "candidates": 958,
+  "authored_in_candidates": 129,
+  "auc_T": 0.5031462162609703,
+  "auc_residual": 0.522282248716675,
+  "auc_transition": 0.7303464977645305,
+  "ng_select": {
+   "selected": 0,
+   "tp": 0,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0
+  }
+ },
+ "seconds": 17.9
+}

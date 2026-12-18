@@ -1,0 +1,722 @@
+{
+ "assist09": {
+  "repro_max_abs_diff": {
+   "assist09__f25__s0__empty__steps": 0.000244140625,
+   "assist09__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 111,
+  "all": {
+   "points": 1006,
+   "chance": 0.00966554106680261,
+   "mean_candidates": 103.98111332007953,
+   "target": {
+    "seeds": 0.013916500994035786,
+    "crossed": 0.0268389662027833,
+    "shared": 0.06262425447316103,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.004292448767068422,
+    "kappa_crossed": 0.017341035627983857,
+    "kappa_shared": 0.053475583858211204,
+    "top5_jaccard_seeds": 0.060947805232099465,
+    "top5_jaccard_crossed": 0.06021805673893149
+   },
+   "gain": {
+    "seeds": 0.06262425447316103,
+    "crossed": 0.11232604373757456,
+    "shared": 0.33101391650099404,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.053475583858211204,
+    "kappa_crossed": 0.10366245640019366,
+    "kappa_shared": 0.3244846955849164,
+    "top5_jaccard_seeds": 0.1482375587743381,
+    "top5_jaccard_crossed": 0.18470131591403957,
+    "pred_success_of_choice": 0.4811815619468689,
+    "same_as_target": 0.016898608349900597,
+    "near_ties_0001": 1.0467196819085487
+   }
+  },
+  "window": {
+   "points": 1006,
+   "chance": 0.1,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.19284294234592445,
+    "crossed": 0.20377733598409542,
+    "shared": 0.34592445328031807,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.10315882482880492,
+    "kappa_crossed": 0.11530815109343935,
+    "kappa_shared": 0.27324939253368674,
+    "top5_jaccard_seeds": 0.5395720912619522,
+    "top5_jaccard_crossed": 0.5408225251664615
+   },
+   "gain": {
+    "seeds": 0.3817097415506958,
+    "crossed": 0.40656063618290256,
+    "shared": 0.6123260437375746,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.31301082394521756,
+    "kappa_crossed": 0.3406229290921139,
+    "kappa_shared": 0.5692511597084162,
+    "top5_jaccard_seeds": 0.5449170059011014,
+    "top5_jaccard_crossed": 0.5152063807630408,
+    "pred_success_of_choice": 0.5430400371551514,
+    "same_as_target": 0.18687872763419483,
+    "near_ties_0001": 1.0278330019880715
+   }
+  }
+ },
+ "assist12": {
+  "repro_max_abs_diff": {
+   "assist12__f25__s0__empty__steps": 0.000244140625,
+   "assist12__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 260,
+  "all": {
+   "points": 1418,
+   "chance": 0.0040234770242293,
+   "mean_candidates": 248.9033850493653,
+   "target": {
+    "seeds": 0.004936530324400564,
+    "crossed": 0.007757404795486601,
+    "shared": 0.022566995768688293,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.0009167417896992701,
+    "kappa_crossed": 0.003749011834235913,
+    "kappa_shared": 0.018618429568053287,
+    "top5_jaccard_seeds": 0.02107820090894844,
+    "top5_jaccard_crossed": 0.020205073096469427
+   },
+   "gain": {
+    "seeds": 0.1755994358251058,
+    "crossed": 0.16502115655853314,
+    "shared": 0.4534555712270804,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.17226907948416614,
+    "kappa_crossed": 0.16164806681715374,
+    "kappa_shared": 0.4512476788710255,
+    "top5_jaccard_seeds": 0.08819710300669399,
+    "top5_jaccard_crossed": 0.11791703046992187,
+    "pred_success_of_choice": 0.5476977229118347,
+    "same_as_target": 0.007052186177715092,
+    "near_ties_0001": 1.031734837799718
+   }
+  },
+  "window": {
+   "points": 1418,
+   "chance": 0.09999999999999999,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.16572637517630465,
+    "crossed": 0.16854724964739068,
+    "shared": 0.3342736248236953,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.07302930575144961,
+    "kappa_crossed": 0.07616361071932298,
+    "kappa_shared": 0.2603040275818837,
+    "top5_jaccard_seeds": 0.4324417355094365,
+    "top5_jaccard_crossed": 0.44900038059417463
+   },
+   "gain": {
+    "seeds": 0.2397743300423131,
+    "crossed": 0.21297602256699577,
+    "shared": 0.5169252468265162,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.15530481115812567,
+    "kappa_crossed": 0.12552891396332863,
+    "kappa_shared": 0.4632502742516847,
+    "top5_jaccard_seeds": 0.43950791412004386,
+    "top5_jaccard_crossed": 0.43833534824366976,
+    "pred_success_of_choice": 0.6210084557533264,
+    "same_as_target": 0.16572637517630465,
+    "near_ties_0001": 1.0253878702397743
+   }
+  }
+ },
+ "assist15": {
+  "repro_max_abs_diff": {
+   "assist15__f25__s0__empty__steps": 0.000244140625,
+   "assist15__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 100,
+  "all": {
+   "points": 899,
+   "chance": 0.010636537455957072,
+   "mean_candidates": 94.25806451612904,
+   "target": {
+    "seeds": 0.01668520578420467,
+    "crossed": 0.01668520578420467,
+    "shared": 0.017797552836484983,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.00611369689425774,
+    "kappa_crossed": 0.00611369689425774,
+    "kappa_shared": 0.007238002667001793,
+    "top5_jaccard_seeds": 0.05402387132086798,
+    "top5_jaccard_crossed": 0.05464625598107244
+   },
+   "gain": {
+    "seeds": 0.26807563959955505,
+    "crossed": 0.3481646273637375,
+    "shared": 0.45161290322580644,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.26020680153441356,
+    "kappa_crossed": 0.34115681717198537,
+    "kappa_shared": 0.4457172540371822,
+    "top5_jaccard_seeds": 0.19545968183343046,
+    "top5_jaccard_crossed": 0.20171442696470507,
+    "pred_success_of_choice": 0.5106690526008606,
+    "same_as_target": 0.010011123470522803,
+    "near_ties_0001": 1.0144605116796441
+   }
+  },
+  "window": {
+   "points": 899,
+   "chance": 0.1,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.16240266963292546,
+    "crossed": 0.14126807563959956,
+    "shared": 0.23915461624026696,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.0693362995921394,
+    "kappa_crossed": 0.04585341737733284,
+    "kappa_shared": 0.15461624026696327,
+    "top5_jaccard_seeds": 0.49441178028497274,
+    "top5_jaccard_crossed": 0.5046038808552713
+   },
+   "gain": {
+    "seeds": 0.3615127919911012,
+    "crossed": 0.42269187986651835,
+    "shared": 0.5105672969966629,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.2905697688790014,
+    "kappa_crossed": 0.3585465331850204,
+    "kappa_shared": 0.4561858855518477,
+    "top5_jaccard_seeds": 0.49874198845277823,
+    "top5_jaccard_crossed": 0.5115692921588362,
+    "pred_success_of_choice": 0.5367978811264038,
+    "same_as_target": 0.16240266963292546,
+    "near_ties_0001": 1.0211345939933258
+   }
+  }
+ },
+ "assist17": {
+  "repro_max_abs_diff": {
+   "assist17__f25__s0__empty__steps": 0.000244140625,
+   "assist17__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 86,
+  "all": {
+   "points": 1378,
+   "chance": 0.015375998465364974,
+   "mean_candidates": 67.59724238026125,
+   "target": {
+    "seeds": 0.2169811320754717,
+    "crossed": 0.21190130624092887,
+    "shared": 0.3439767779390421,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.20475342191119145,
+    "kappa_crossed": 0.19959426894861343,
+    "kappa_shared": 0.3337322459756414,
+    "top5_jaccard_seeds": 0.23957253438385512,
+    "top5_jaccard_crossed": 0.22715230262400074
+   },
+   "gain": {
+    "seeds": 0.14078374455732948,
+    "crossed": 0.1378809869375907,
+    "shared": 0.1995645863570392,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.12736612747252146,
+    "kappa_crossed": 0.12441804006533404,
+    "kappa_shared": 0.18706489746806687,
+    "top5_jaccard_seeds": 0.257720528946944,
+    "top5_jaccard_crossed": 0.2459799110742507,
+    "pred_success_of_choice": 0.30052345991134644,
+    "same_as_target": 0.0021770682148040637,
+    "near_ties_0001": 1.0428156748911466
+   }
+  },
+  "window": {
+   "points": 1378,
+   "chance": 0.09999999999999996,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.44920174165457183,
+    "crossed": 0.46008708272859217,
+    "shared": 0.634978229317852,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.38800193517174647,
+    "kappa_crossed": 0.40009675858732463,
+    "kappa_shared": 0.5944202547976133,
+    "top5_jaccard_seeds": 0.6050435413642961,
+    "top5_jaccard_crossed": 0.5917565139263253
+   },
+   "gain": {
+    "seeds": 0.28664731494920176,
+    "crossed": 0.3011611030478955,
+    "shared": 0.5979680696661829,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.2073859054991131,
+    "kappa_crossed": 0.2235123367198839,
+    "kappa_shared": 0.5532978551846477,
+    "top5_jaccard_seeds": 0.43499032414126754,
+    "top5_jaccard_crossed": 0.44372451447923145,
+    "pred_success_of_choice": 0.3285699486732483,
+    "same_as_target": 0.06095791001451379,
+    "near_ties_0001": 1.0319303338171262
+   }
+  }
+ },
+ "junyi": {
+  "repro_max_abs_diff": {
+   "junyi__f25__s0__empty__steps": 0.000244140625,
+   "junyi__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 690,
+  "all": {
+   "points": 1190,
+   "chance": 0.0014644161924378789,
+   "mean_candidates": 682.9159663865546,
+   "target": {
+    "seeds": 0.0,
+    "crossed": 0.0025210084033613447,
+    "shared": 0.0058823529411764705,
+    "graph_seeds": NaN,
+    "kappa_seeds": -0.001466563852290417,
+    "kappa_crossed": 0.0010581417708666178,
+    "kappa_shared": 0.004424415935075998,
+    "top5_jaccard_seeds": 0.004901960784313725,
+    "top5_jaccard_crossed": 0.0051587301587301595
+   },
+   "gain": {
+    "seeds": 0.11764705882352941,
+    "crossed": 0.17142857142857143,
+    "shared": 0.23865546218487396,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.11635303189503786,
+    "kappa_crossed": 0.17021341852238794,
+    "kappa_shared": 0.23753890180657555,
+    "top5_jaccard_seeds": 0.07860477524343071,
+    "top5_jaccard_crossed": 0.10282112845138056,
+    "pred_success_of_choice": 0.39781224727630615,
+    "same_as_target": 0.0,
+    "near_ties_0001": 1.0126050420168067
+   }
+  },
+  "window": {
+   "points": 1190,
+   "chance": 0.1,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.11260504201680673,
+    "crossed": 0.11260504201680673,
+    "shared": 0.25546218487394956,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.014005602240896354,
+    "kappa_crossed": 0.014005602240896354,
+    "kappa_shared": 0.17273576097105506,
+    "top5_jaccard_seeds": 0.4213018540749633,
+    "top5_jaccard_crossed": 0.4229891956782713
+   },
+   "gain": {
+    "seeds": 0.17394957983193277,
+    "crossed": 0.1957983193277311,
+    "shared": 0.4361344537815126,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.08216619981325862,
+    "kappa_crossed": 0.10644257703081231,
+    "kappa_shared": 0.3734827264239029,
+    "top5_jaccard_seeds": 0.4554955315459517,
+    "top5_jaccard_crossed": 0.4596738695478191,
+    "pred_success_of_choice": 0.5258681178092957,
+    "same_as_target": 0.12605042016806722,
+    "near_ties_0001": 1.0252100840336134
+   }
+  }
+ },
+ "algebra05": {
+  "repro_max_abs_diff": {
+   "algebra05__f25__s0__empty__steps": 0.000244140625,
+   "algebra05__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 109,
+  "all": {
+   "points": 449,
+   "chance": 0.009909676666820544,
+   "mean_candidates": 101.06236080178174,
+   "target": {
+    "seeds": 0.011135857461024499,
+    "crossed": 0.013363028953229399,
+    "shared": 0.015590200445434299,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.0012384534676351214,
+    "kappa_crossed": 0.0034879164102755832,
+    "kappa_shared": 0.005737379352916045,
+    "top5_jaccard_seeds": 0.036403648319015804,
+    "top5_jaccard_crossed": 0.0400537349312405
+   },
+   "gain": {
+    "seeds": 0.11358574610244988,
+    "crossed": 0.0757238307349666,
+    "shared": 0.36971046770601335,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.10471374882909633,
+    "kappa_crossed": 0.06647287880420849,
+    "kappa_shared": 0.3634019872327494,
+    "top5_jaccard_seeds": 0.11648460423516104,
+    "top5_jaccard_crossed": 0.12257397391027681,
+    "pred_success_of_choice": 0.5265430212020874,
+    "same_as_target": 0.026726057906458798,
+    "near_ties_0001": 1.0289532293986636
+   }
+  },
+  "window": {
+   "points": 449,
+   "chance": 0.10000000000000002,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.12026726057906459,
+    "crossed": 0.14253897550111358,
+    "shared": 0.22271714922049,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.022519178421182853,
+    "kappa_crossed": 0.04726552833457062,
+    "kappa_shared": 0.13635238802276664,
+    "top5_jaccard_seeds": 0.4302064552621346,
+    "top5_jaccard_crossed": 0.465019266801004
+   },
+   "gain": {
+    "seeds": 0.36080178173719374,
+    "crossed": 0.3429844097995546,
+    "shared": 0.5456570155902004,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.2897797574857708,
+    "kappa_crossed": 0.2699826775550606,
+    "kappa_shared": 0.4951744617668893,
+    "top5_jaccard_seeds": 0.414651606745148,
+    "top5_jaccard_crossed": 0.43954820235443853,
+    "pred_success_of_choice": 0.6031093597412109,
+    "same_as_target": 0.12694877505567928,
+    "near_ties_0001": 1.0155902004454342
+   }
+  }
+ },
+ "eedi": {
+  "repro_max_abs_diff": {
+   "eedi__f25__s0__empty__steps": 0.000244140625,
+   "eedi__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 57,
+  "all": {
+   "points": 1811,
+   "chance": 0.020555171909933664,
+   "mean_candidates": 49.52954168967421,
+   "target": {
+    "seeds": 0.15461071231363888,
+    "crossed": 0.13804527885146328,
+    "shared": 0.26780784097183874,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.1368689042598915,
+    "kappa_crossed": 0.11995581943154192,
+    "kappa_shared": 0.2524416505869472,
+    "top5_jaccard_seeds": 0.17981602727599416,
+    "top5_jaccard_crossed": 0.17969989394616673
+   },
+   "gain": {
+    "seeds": 0.3241303147432358,
+    "crossed": 0.3180563224737714,
+    "shared": 0.5637769188293761,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.30994613900333584,
+    "kappa_crossed": 0.30374467456627435,
+    "kappa_shared": 0.554622099520127,
+    "top5_jaccard_seeds": 0.2182890273724067,
+    "top5_jaccard_crossed": 0.1756308450124022,
+    "pred_success_of_choice": 0.5368508100509644,
+    "same_as_target": 0.02319160684704583,
+    "near_ties_0001": 1.0717835450027609
+   }
+  },
+  "window": {
+   "points": 1811,
+   "chance": 0.10000000000000002,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.30425179458862506,
+    "crossed": 0.3036996134732192,
+    "shared": 0.4770844837106571,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.22694643843180556,
+    "kappa_crossed": 0.22633290385913243,
+    "kappa_shared": 0.41898275967850784,
+    "top5_jaccard_seeds": 0.6407842724794685,
+    "top5_jaccard_crossed": 0.6439724610624668
+   },
+   "gain": {
+    "seeds": 0.3180563224737714,
+    "crossed": 0.2965212589729431,
+    "shared": 0.6824958586416344,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.24228480274863487,
+    "kappa_crossed": 0.21835695441438122,
+    "kappa_shared": 0.6472176207129271,
+    "top5_jaccard_seeds": 0.5222340546746953,
+    "top5_jaccard_crossed": 0.5110370487234099,
+    "pred_success_of_choice": 0.5615191459655762,
+    "same_as_target": 0.09166206515737162,
+    "near_ties_0001": 1.0629486471562672
+   }
+  }
+ },
+ "ednet": {
+  "repro_max_abs_diff": {
+   "ednet__f25__s0__empty__steps": 0.000244140625,
+   "ednet__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 142,
+  "all": {
+   "points": 1069,
+   "chance": 0.008526225355925742,
+   "mean_candidates": 120.0289990645463,
+   "target": {
+    "seeds": 0.08606173994387278,
+    "crossed": 0.1019644527595884,
+    "shared": 0.1403180542563143,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.07820228489228698,
+    "kappa_crossed": 0.0942417538347958,
+    "kappa_shared": 0.13292517893143474,
+    "top5_jaccard_seeds": 0.1055392222370707,
+    "top5_jaccard_crossed": 0.12427056884493742
+   },
+   "gain": {
+    "seeds": 0.23386342376052385,
+    "crossed": 0.21141253507951357,
+    "shared": 0.2609915809167446,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.22727499624031017,
+    "kappa_crossed": 0.20463104008618008,
+    "kappa_shared": 0.25463644325988405,
+    "top5_jaccard_seeds": 0.1169614088229617,
+    "top5_jaccard_crossed": 0.07778742928415519,
+    "pred_success_of_choice": 0.43852829933166504,
+    "same_as_target": 0.005612722170252572,
+    "near_ties_0001": 1.0551917680074836
+   }
+  },
+  "window": {
+   "points": 1069,
+   "chance": 0.09999999999999999,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.2666043030869972,
+    "crossed": 0.32273152478952294,
+    "shared": 0.46117867165575305,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.18511589231888578,
+    "kappa_crossed": 0.24747947198835885,
+    "kappa_shared": 0.40130963517305895,
+    "top5_jaccard_seeds": 0.6011886201315575,
+    "top5_jaccard_crossed": 0.6551925104310511
+   },
+   "gain": {
+    "seeds": 0.09448082319925163,
+    "crossed": 0.09541627689429373,
+    "shared": 0.46024321796071094,
+    "graph_seeds": NaN,
+    "kappa_seeds": -0.0061324186674981745,
+    "kappa_crossed": -0.005093025673006957,
+    "kappa_shared": 0.4002702421785677,
+    "top5_jaccard_seeds": 0.3529778609292173,
+    "top5_jaccard_crossed": 0.35895065852970437,
+    "pred_success_of_choice": 0.4656376540660858,
+    "same_as_target": 0.05612722170252572,
+    "near_ties_0001": 1.0458372310570627
+   }
+  }
+ },
+ "bridge06": {
+  "repro_max_abs_diff": {
+   "bridge06__f25__s0__empty__steps": 0.000244140625,
+   "bridge06__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 492,
+  "all": {
+   "points": 1219,
+   "chance": 0.0020710756087746226,
+   "mean_candidates": 482.90319934372434,
+   "target": {
+    "seeds": 0.002461033634126333,
+    "crossed": 0.003281378178835111,
+    "shared": 0.004922067268252666,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.00039076733404595895,
+    "kappa_crossed": 0.0012128144003830923,
+    "kappa_shared": 0.0028569085330573587,
+    "top5_jaccard_seeds": 0.007451462947771396,
+    "top5_jaccard_crossed": 0.007656549083948591
+   },
+   "gain": {
+    "seeds": 0.015586546349466776,
+    "crossed": 0.017227235438884332,
+    "shared": 0.043478260869565216,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.01354352039544009,
+    "kappa_crossed": 0.015187614528114358,
+    "kappa_shared": 0.041493120650902625,
+    "top5_jaccard_seeds": 0.030717345729650895,
+    "top5_jaccard_crossed": 0.015335885516361317,
+    "pred_success_of_choice": 0.5073367953300476,
+    "same_as_target": 0.002461033634126333,
+    "near_ties_0001": 1.0278917145200985
+   }
+  },
+  "window": {
+   "points": 1219,
+   "chance": 0.09999999999999999,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.14930270713699753,
+    "crossed": 0.13945857260049221,
+    "shared": 0.2018047579983593,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.054780785707775045,
+    "kappa_crossed": 0.043842858444991355,
+    "kappa_shared": 0.1131163977759548,
+    "top5_jaccard_seeds": 0.47050014974543286,
+    "top5_jaccard_crossed": 0.4355931872338763
+   },
+   "gain": {
+    "seeds": 0.3018867924528302,
+    "crossed": 0.1911402789171452,
+    "shared": 0.3855619360131255,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.22431865828092243,
+    "kappa_crossed": 0.10126697657460577,
+    "kappa_shared": 0.3172910400145839,
+    "top5_jaccard_seeds": 0.3635981874291964,
+    "top5_jaccard_crossed": 0.35398843704832217,
+    "pred_success_of_choice": 0.6428722143173218,
+    "same_as_target": 0.14848236259228875,
+    "near_ties_0001": 1.0123051681706317
+   }
+  }
+ },
+ "statics11": {
+  "repro_max_abs_diff": {
+   "statics11__f25__s0__empty__steps": 0.000244140625,
+   "statics11__f25__s0__support__steps": 0.000244140625
+  },
+  "K": 80,
+  "all": {
+   "points": 377,
+   "chance": 0.014543332122792487,
+   "mean_candidates": 69.85145888594164,
+   "target": {
+    "seeds": 0.013262599469496022,
+    "crossed": 0.029177718832891247,
+    "shared": 0.034482758620689655,
+    "graph_seeds": NaN,
+    "kappa_seeds": -0.0012996336572112478,
+    "kappa_crossed": 0.014850360434034095,
+    "kappa_shared": 0.02023369179778254,
+    "top5_jaccard_seeds": 0.05694497073807419,
+    "top5_jaccard_crossed": 0.06788135236411098
+   },
+   "gain": {
+    "seeds": 0.33687002652519893,
+    "crossed": 0.41379310344827586,
+    "shared": 0.38992042440318303,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.32708357953144407,
+    "kappa_crossed": 0.40514188430579656,
+    "kappa_shared": 0.38091689316892857,
+    "top5_jaccard_seeds": 0.11625826280998695,
+    "top5_jaccard_crossed": 0.11153214601490465,
+    "pred_success_of_choice": 0.5732128620147705,
+    "same_as_target": 0.015915119363395226,
+    "near_ties_0001": 1.0185676392572944
+   }
+  },
+  "window": {
+   "points": 377,
+   "chance": 0.09999999999999999,
+   "mean_candidates": 10.0,
+   "target": {
+    "seeds": 0.1724137931034483,
+    "crossed": 0.2519893899204244,
+    "shared": 0.2493368700265252,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.08045977011494256,
+    "kappa_crossed": 0.1688770999115827,
+    "kappa_shared": 0.16592985558502799,
+    "top5_jaccard_seeds": 0.48452696728558803,
+    "top5_jaccard_crossed": 0.5207254431392363
+   },
+   "gain": {
+    "seeds": 0.20689655172413793,
+    "crossed": 0.18037135278514588,
+    "shared": 0.4907161803713528,
+    "graph_seeds": NaN,
+    "kappa_seeds": 0.11877394636015326,
+    "kappa_crossed": 0.08930150309460654,
+    "kappa_shared": 0.4341290893015031,
+    "top5_jaccard_seeds": 0.4431918656056587,
+    "top5_jaccard_crossed": 0.46749610542713993,
+    "pred_success_of_choice": 0.7161080241203308,
+    "same_as_target": 0.1962864721485411,
+    "near_ties_0001": 1.0053050397877985
+   }
+  }
+ },
+ "_summary": {
+  "corpora": [
+   "assist09",
+   "assist12",
+   "assist15",
+   "assist17",
+   "junyi",
+   "algebra05",
+   "eedi",
+   "ednet",
+   "bridge06",
+   "statics11"
+  ],
+  "all|target|seeds": 0.05200513120002712,
+  "all|target|crossed": 0.055153574900277225,
+  "all|target|shared": 0.09159688555210824,
+  "all|target|kappa_seeds": 0.04300105218065748,
+  "all|target|kappa_crossed": 0.046160481958698804,
+  "all|target|top5_jaccard_seeds": 0.0766679704148011,
+  "all|target|top5_jaccard_crossed": 0.07869425177696085,
+  "all|gain|seeds": 0.17887661907595562,
+  "all|gain|crossed": 0.1971034413201419,
+  "all|gain|shared": 0.3302180092220676,
+  "all|gain|kappa_seeds": 0.17122326082439768,
+  "all|gain|kappa_crossed": 0.18962768912676287,
+  "all|gain|top5_jaccard_seeds": 0.13669302967750047,
+  "all|gain|top5_jaccard_crossed": 0.13559940926123978,
+  "all|chance": 0.00967714518690389,
+  "all|gain|same_as_target": 0.011004552613422132,
+  "all|gain|pred_success_of_choice": 0.48203558325767515,
+  "all|gain|near_ties_0001": 1.0350723644482165,
+  "window|target|seeds": 0.20956186293216658,
+  "window|target|crossed": 0.2246702862301257,
+  "window|target|shared": 0.3421915041147866,
+  "window|target|kappa_seeds": 0.12173540325796287,
+  "window|target|kappa_crossed": 0.1385225402556952,
+  "window|target|top5_jaccard_seeds": 0.5119977467399802,
+  "window|target|top5_jaccard_crossed": 0.5229675364888139,
+  "window|gain|seeds": 0.2725716029952429,
+  "window|gain|crossed": 0.2645621538361126,
+  "window|gain|shared": 0.5238595319585473,
+  "window|gain|kappa_seeds": 0.19174622555026993,
+  "window|gain|kappa_crossed": 0.1828468375956806,
+  "window|gain|top5_jaccard_seeds": 0.4470306339545059,
+  "window|gain|top5_jaccard_crossed": 0.4499529857275612,
+  "window|chance": 0.1,
+  "window|gain|same_as_target": 0.13215229992824123,
+  "window|gain|pred_success_of_choice": 0.5544530838727951,
+  "window|gain|near_ties_0001": 1.0273482170689106
+ }
+}

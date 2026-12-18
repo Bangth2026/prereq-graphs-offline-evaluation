@@ -1,0 +1,73 @@
+r27_controls.py --data dbe_kt22 --frac 0.1 --sub 0 --cond expert_emb --out /home/claude/kt/runs_r28/repro
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 0 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 1 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 2 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 0 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 1 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 2 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 0 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 1 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 2 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_support_emb --rep 0 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_support_emb --rep 1 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_support_emb --rep 2 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_dp_emb --rep 0 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_dp_emb --rep 1 --save --out /home/claude/kt/runs_r28/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_dp_emb --rep 2 --save --out /home/claude/kt/runs_r28/dec_anc
+r24_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 0 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 0 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 0 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 0 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 1 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 1 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 1 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 1 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 2 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 2 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 2 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 2 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 3 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 3 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_free --frac 0.5 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r24_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 3 --cond empty --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 3 --cond true_emb --out /home/claude/kt/runs_r28/bkt
+r20_controls.py --data dbe_kt22_bkt_gated --frac 0.5 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r28/bkt
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond empty --rep 2 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_emb --rep 0 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_emb --rep 1 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_emb --rep 2 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_dp_emb --rep 0 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_dp_emb --rep 1 --save --out /home/claude/kt/runs_r28/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_dp_emb --rep 2 --save --out /home/claude/kt/runs_r28/dec_dbe
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 0 --cond map_emb --out /home/claude/kt/runs_r27/cmpc2
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 0 --cond map_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 0 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 0 --cond true_emb --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 1 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 1 --cond map_emb --out /home/claude/kt/runs_r27/cmpc2
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 1 --cond map_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 1 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 1 --cond true_emb --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 2 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 2 --cond map_emb --out /home/claude/kt/runs_r27/cmpc2
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 2 --cond map_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 2 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 2 --cond true_emb --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 3 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 3 --cond map_emb --out /home/claude/kt/runs_r27/cmpc2
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 3 --cond map_dp_emb --out /home/claude/kt/runs_r27/cmpc2
+r24_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 3 --cond empty --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 3 --cond true_emb --out /home/claude/kt/runs_r27/cmpc2
+r20_controls.py --data dbe_kt22_c2t_a0p3 --frac 0.5 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r27/cmpc2

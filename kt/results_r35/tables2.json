@@ -1,0 +1,584 @@
+{
+ "controls": {
+  "sim_dbe|transition": {
+   "n": 5,
+   "zr": "\u22121.6 to \u22120.6",
+   "zq": "\u22121.3 to 0.8",
+   "zd": "\u22122.9 to \u22120.0",
+   "zf": "\u22124.6 to \u22123.0",
+   "dep": 0,
+   "ori": 0,
+   "both": 0
+  },
+  "sim_dbe|planted": {
+   "n": 5,
+   "zr": "6.8 to 8.1",
+   "zq": "11.6 to 15.4",
+   "zd": "4.2 to 6.1",
+   "zf": "2.9 to 3.2",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "sim_dbe_mix|transition": {
+   "n": 5,
+   "zr": "\u22120.8 to 0.6",
+   "zq": "\u22122.3 to 1.3",
+   "zd": "\u22121.1 to 5.1",
+   "zf": "\u22121.1 to 1.9",
+   "dep": 0,
+   "ori": 3,
+   "both": 0
+  },
+  "sim_dbe_mix|planted": {
+   "n": 5,
+   "zr": "12.7 to 13.5",
+   "zq": "22.7 to 32.7",
+   "zd": "3.9 to 8.6",
+   "zf": "2.4 to 3.2",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "sim_dbe_mixrev|transition": {
+   "n": 5,
+   "zr": "\u22120.8 to 0.6",
+   "zq": "\u22122.3 to 1.3",
+   "zd": "\u22121.1 to 5.1",
+   "zf": "\u22121.1 to 1.9",
+   "dep": 0,
+   "ori": 3,
+   "both": 0
+  },
+  "sim_dbe_mixrev|planted": {
+   "n": 5,
+   "zr": "9.0 to 9.4",
+   "zq": "15.2 to 19.6",
+   "zd": "\u22128.6 to \u22123.9",
+   "zf": "\u22123.2 to \u22122.3",
+   "dep": 5,
+   "ori": 0,
+   "both": 0
+  },
+  "sim_dbe_mixrnd|transition": {
+   "n": 5,
+   "zr": "\u22120.8 to 0.6",
+   "zq": "\u22122.3 to 1.3",
+   "zd": "\u22121.1 to 5.1",
+   "zf": "\u22121.1 to 1.9",
+   "dep": 0,
+   "ori": 3,
+   "both": 0
+  },
+  "sim_dbe_mixrnd|planted": {
+   "n": 5,
+   "zr": "10.3 to 11.6",
+   "zq": "14.1 to 33.5",
+   "zd": "\u22123.6 to \u22121.4",
+   "zf": "\u22122.1 to \u22120.6",
+   "dep": 5,
+   "ori": 0,
+   "both": 0
+  },
+  "sim_pfa_mix|transition": {
+   "n": 5,
+   "zr": "\u22121.3 to 0.6",
+   "zq": "\u22123.1 to 1.7",
+   "zd": "\u22120.4 to 2.6",
+   "zf": "\u22120.7 to 0.6",
+   "dep": 0,
+   "ori": 2,
+   "both": 0
+  },
+  "sim_pfa_mix|planted": {
+   "n": 5,
+   "zr": "13.9 to 15.2",
+   "zq": "29.9 to 40.4",
+   "zd": "9.6 to 12.6",
+   "zf": "3.7 to 4.3",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "sim_pfa_mix0|transition": {
+   "n": 5,
+   "zr": "\u22120.6 to 1.0",
+   "zq": "\u22121.7 to 1.8",
+   "zd": "0.3 to 2.6",
+   "zf": "\u22120.6 to 1.7",
+   "dep": 0,
+   "ori": 2,
+   "both": 0
+  },
+  "sim_pfa_mix0|planted": {
+   "n": 5,
+   "zr": "5.4 to 7.5",
+   "zq": "5.5 to 10.7",
+   "zd": "0.7 to 2.5",
+   "zf": "0.3 to 1.5",
+   "dep": 5,
+   "ori": 2,
+   "both": 2
+  },
+  "dbe_kt22_c2t_a0|transition": {
+   "n": 5,
+   "zr": "\u22120.0 to 1.8",
+   "zq": "1.3 to 3.3",
+   "zd": "\u22120.4 to 1.9",
+   "zf": "\u22120.2 to 1.5",
+   "dep": 1,
+   "ori": 1,
+   "both": 1
+  },
+  "dbe_kt22_c2t_a0|planted": {
+   "n": 5,
+   "zr": "0.2 to 2.1",
+   "zq": "0.6 to 2.7",
+   "zd": "\u22122.9 to \u22121.3",
+   "zf": "\u22121.1 to \u22120.2",
+   "dep": 2,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_c2t_a0p3|transition": {
+   "n": 5,
+   "zr": "0.3 to 2.4",
+   "zq": "1.5 to 4.1",
+   "zd": "\u22120.5 to 2.3",
+   "zf": "\u22120.3 to 1.2",
+   "dep": 2,
+   "ori": 1,
+   "both": 1
+  },
+  "dbe_kt22_c2t_a0p3|planted": {
+   "n": 5,
+   "zr": "1.1 to 2.5",
+   "zq": "1.6 to 3.2",
+   "zd": "\u22122.3 to 0.3",
+   "zf": "\u22120.6 to 0.2",
+   "dep": 4,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_c2t_a7p44|transition": {
+   "n": 5,
+   "zr": "1.8 to 2.2",
+   "zq": "2.5 to 3.9",
+   "zd": "\u22122.1 to 0.2",
+   "zf": "\u22121.6 to 0.2",
+   "dep": 5,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_c2t_a7p44|planted": {
+   "n": 5,
+   "zr": "6.1 to 6.8",
+   "zq": "6.4 to 8.5",
+   "zd": "1.1 to 3.3",
+   "zf": "0.7 to 2.0",
+   "dep": 5,
+   "ori": 3,
+   "both": 3
+  },
+  "dbe_kt22_c2l_a0p87|transition": {
+   "n": 5,
+   "zr": "0.5 to 1.8",
+   "zq": "2.2 to 3.4",
+   "zd": "\u22120.2 to 1.7",
+   "zf": "\u22120.2 to 1.1",
+   "dep": 1,
+   "ori": 1,
+   "both": 1
+  },
+  "dbe_kt22_c2l_a0p87|planted": {
+   "n": 5,
+   "zr": "1.9 to 3.0",
+   "zq": "2.2 to 3.8",
+   "zd": "\u22122.2 to 0.3",
+   "zf": "\u22120.7 to 0.2",
+   "dep": 5,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_c2l_a12|transition": {
+   "n": 5,
+   "zr": "3.2 to 4.3",
+   "zq": "4.0 to 7.0",
+   "zd": "\u22120.9 to 1.9",
+   "zf": "\u22120.5 to 1.0",
+   "dep": 5,
+   "ori": 1,
+   "both": 1
+  },
+  "dbe_kt22_c2l_a12|planted": {
+   "n": 5,
+   "zr": "7.1 to 8.6",
+   "zq": "10.1 to 12.0",
+   "zd": "2.1 to 3.3",
+   "zf": "1.3 to 2.2",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "dbe_kt22_bkc_free|transition": {
+   "n": 5,
+   "zr": "\u22120.4 to 2.2",
+   "zq": "0.9 to 2.0",
+   "zd": "0.8 to 2.7",
+   "zf": "\u22121.0 to 0.7",
+   "dep": 2,
+   "ori": 2,
+   "both": 1
+  },
+  "dbe_kt22_bkc_free|planted": {
+   "n": 5,
+   "zr": "0.2 to 1.9",
+   "zq": "0.1 to 2.9",
+   "zd": "\u22121.6 to 4.4",
+   "zf": "\u22122.4 to 1.6",
+   "dep": 1,
+   "ori": 3,
+   "both": 1
+  },
+  "dbe_kt22_bkc_learnonly|transition": {
+   "n": 5,
+   "zr": "\u22120.1 to 2.6",
+   "zq": "1.1 to 2.4",
+   "zd": "0.1 to 2.3",
+   "zf": "\u22121.2 to 0.4",
+   "dep": 4,
+   "ori": 2,
+   "both": 2
+  },
+  "dbe_kt22_bkc_learnonly|planted": {
+   "n": 5,
+   "zr": "1.5 to 3.2",
+   "zq": "1.4 to 3.9",
+   "zd": "\u22121.1 to 4.0",
+   "zf": "\u22122.0 to 2.2",
+   "dep": 3,
+   "ori": 3,
+   "both": 2
+  },
+  "dbe_kt22_bkc_gated|transition": {
+   "n": 5,
+   "zr": "3.2 to 4.9",
+   "zq": "3.0 to 5.1",
+   "zd": "0.7 to 1.9",
+   "zf": "\u22120.1 to 1.0",
+   "dep": 5,
+   "ori": 1,
+   "both": 1
+  },
+  "dbe_kt22_bkc_gated|planted": {
+   "n": 5,
+   "zr": "6.3 to 7.3",
+   "zq": "5.6 to 7.3",
+   "zd": "2.3 to 6.4",
+   "zf": "1.3 to 3.2",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "dbe_kt22_bkc_freerev|transition": {
+   "n": 5,
+   "zr": "\u22120.4 to 2.2",
+   "zq": "0.9 to 2.0",
+   "zd": "0.8 to 2.7",
+   "zf": "\u22121.0 to 0.7",
+   "dep": 2,
+   "ori": 2,
+   "both": 1
+  },
+  "dbe_kt22_bkc_freerev|planted": {
+   "n": 5,
+   "zr": "\u22122.6 to 1.5",
+   "zq": "\u22122.8 to 0.3",
+   "zd": "\u22124.4 to 1.6",
+   "zf": "\u22121.6 to 2.4",
+   "dep": 0,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_bkc_freernd|transition": {
+   "n": 5,
+   "zr": "\u22120.4 to 2.2",
+   "zq": "0.9 to 2.0",
+   "zd": "0.8 to 2.7",
+   "zf": "\u22121.0 to 0.7",
+   "dep": 2,
+   "ori": 2,
+   "both": 1
+  },
+  "dbe_kt22_bkc_freernd|planted": {
+   "n": 5,
+   "zr": "\u22121.0 to 0.2",
+   "zq": "\u22121.5 to \u22120.2",
+   "zd": "\u22121.4 to 1.0",
+   "zf": "\u22120.6 to 0.8",
+   "dep": 0,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_bkt_free|transition": {
+   "n": 5,
+   "zr": "2.8 to 3.9",
+   "zq": "1.5 to 3.6",
+   "zd": "\u22120.4 to 2.8",
+   "zf": "\u22121.4 to 0.6",
+   "dep": 4,
+   "ori": 1,
+   "both": 1
+  },
+  "dbe_kt22_bkt_free|planted": {
+   "n": 5,
+   "zr": "2.2 to 3.5",
+   "zq": "1.8 to 4.0",
+   "zd": "\u22120.3 to 1.6",
+   "zf": "\u22121.0 to 0.8",
+   "dep": 5,
+   "ori": 0,
+   "both": 0
+  },
+  "dbe_kt22_bkt_gated|transition": {
+   "n": 5,
+   "zr": "4.4 to 6.6",
+   "zq": "4.1 to 6.8",
+   "zd": "0.0 to 2.8",
+   "zf": "\u22120.5 to 0.6",
+   "dep": 5,
+   "ori": 2,
+   "both": 2
+  },
+  "dbe_kt22_bkt_gated|planted": {
+   "n": 5,
+   "zr": "6.8 to 8.3",
+   "zq": "9.7 to 13.1",
+   "zd": "3.1 to 3.9",
+   "zf": "1.9 to 2.5",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "junyi_c2t_a0|transition": {
+   "n": 5,
+   "zr": "0.3 to 4.0",
+   "zq": "\u22121.4 to 3.1",
+   "zd": "\u22120.9 to 1.5",
+   "zf": "\u22122.6 to \u22120.4",
+   "dep": 1,
+   "ori": 0,
+   "both": 0
+  },
+  "junyi_c2t_a0|map": {
+   "n": 5,
+   "zr": "\u22120.3 to 0.3",
+   "zq": "\u22120.8 to 0.5",
+   "zd": "\u22122.3 to 2.0",
+   "zf": "\u22123.4 to \u22120.4",
+   "dep": 0,
+   "ori": 1,
+   "both": 0
+  },
+  "junyi_c2t_a0p64|transition": {
+   "n": 5,
+   "zr": "2.1 to 5.1",
+   "zq": "0.5 to 5.0",
+   "zd": "0.0 to 4.4",
+   "zf": "\u22121.9 to 1.1",
+   "dep": 2,
+   "ori": 1,
+   "both": 1
+  },
+  "junyi_c2t_a0p64|map": {
+   "n": 5,
+   "zr": "0.6 to 2.0",
+   "zq": "1.3 to 5.2",
+   "zd": "0.1 to 4.7",
+   "zf": "\u22121.2 to 2.6",
+   "dep": 3,
+   "ori": 3,
+   "both": 3
+  },
+  "junyi_c2t_a2p13|transition": {
+   "n": 5,
+   "zr": "2.9 to 6.1",
+   "zq": "0.4 to 8.1",
+   "zd": "1.5 to 5.9",
+   "zf": "\u22120.6 to 2.9",
+   "dep": 3,
+   "ori": 3,
+   "both": 2
+  },
+  "junyi_c2t_a2p13|map": {
+   "n": 5,
+   "zr": "2.0 to 3.7",
+   "zq": "4.6 to 8.8",
+   "zd": "1.8 to 8.7",
+   "zf": "0.1 to 4.8",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "junyi_cmpc_a0|transition": {
+   "n": 5,
+   "zr": "1.9 to 2.8",
+   "zq": "0.9 to 1.9",
+   "zd": "\u22120.9 to 2.7",
+   "zf": "\u22122.4 to 0.3",
+   "dep": 1,
+   "ori": 1,
+   "both": 0
+  },
+  "junyi_cmpc_a0|map": {
+   "n": 5,
+   "zr": "\u22120.8 to 0.9",
+   "zq": "\u22121.1 to 1.2",
+   "zd": "\u22123.1 to 1.8",
+   "zf": "\u22123.2 to 0.3",
+   "dep": 0,
+   "ori": 1,
+   "both": 0
+  },
+  "junyi_cmpc_a2p27|transition": {
+   "n": 5,
+   "zr": "2.2 to 4.1",
+   "zq": "0.5 to 4.4",
+   "zd": "1.0 to 4.1",
+   "zf": "\u22120.5 to 0.7",
+   "dep": 4,
+   "ori": 3,
+   "both": 3
+  },
+  "junyi_cmpc_a2p27|map": {
+   "n": 5,
+   "zr": "1.4 to 2.9",
+   "zq": "2.9 to 5.4",
+   "zd": "0.5 to 5.0",
+   "zf": "\u22120.2 to 3.0",
+   "dep": 2,
+   "ori": 4,
+   "both": 2
+  },
+  "junyi_cmpc_a6|transition": {
+   "n": 5,
+   "zr": "4.0 to 5.5",
+   "zq": "2.8 to 6.4",
+   "zd": "2.4 to 5.1",
+   "zf": "0.5 to 1.5",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  },
+  "junyi_cmpc_a6|map": {
+   "n": 5,
+   "zr": "2.7 to 4.3",
+   "zq": "7.0 to 10.1",
+   "zd": "5.1 to 11.0",
+   "zf": "3.0 to 5.8",
+   "dep": 5,
+   "ori": 5,
+   "both": 5
+  }
+ },
+ "real": {
+  "Junyi expert map": {
+   "n": 4197,
+   "z_rewire": 2.1834580159879273,
+   "z_null": 2.172888041411558,
+   "z_seq": 0.020826823354326802,
+   "rho": 0.0,
+   "z_dir": -2.654134482178556,
+   "z_flip": -2.1130856215461753,
+   "dir_pairs": 231,
+   "rho_dir": 0.0,
+   "dependence": "WEAK",
+   "oriented": false,
+   "causal": null,
+   "verdict": "TEST-ONLINE (sequences)"
+  },
+  "Junyi transition-built": {
+   "n": 4197,
+   "z_rewire": 5.256447251306541,
+   "z_null": 5.164199178141975,
+   "z_seq": 0.18406350905156613,
+   "rho": 0.8,
+   "z_dir": -0.8800580925908218,
+   "z_flip": -2.4533374480048407,
+   "dir_pairs": 879,
+   "rho_dir": 0.0,
+   "dependence": "WEAK",
+   "oriented": false,
+   "causal": null,
+   "verdict": "TEST-ONLINE (sequences)"
+  },
+  "DBE-KT22 instructor relations (oriented)": {
+   "n": 774,
+   "z_rewire": 4.532005741303764,
+   "z_null": -0.6630439381831243,
+   "z_seq": 6.286974040231738,
+   "rho": 1.0,
+   "z_dir": -1.0942380901348692,
+   "z_flip": -0.1993872682677513,
+   "dir_pairs": 44,
+   "rho_dir": 0.0,
+   "dependence": "SUPPORTED",
+   "oriented": false,
+   "causal": null,
+   "verdict": "TEST-ONLINE (undirected)"
+  },
+  "DBE-KT22 transition-built": {
+   "n": 774,
+   "z_rewire": 2.9226215434368017,
+   "z_null": -2.0765298660555556,
+   "z_seq": 6.149846571001322,
+   "rho": 0.8,
+   "z_dir": 1.8798872553934283,
+   "z_flip": 0.8403505844043307,
+   "dir_pairs": 156,
+   "rho_dir": 0.2,
+   "dependence": "SUPPORTED",
+   "oriented": false,
+   "causal": null,
+   "verdict": "TEST-ONLINE (undirected)"
+  },
+  "ASSISTments 2009\u201310 transition-built": {
+   "n": 6487,
+   "z_rewire": 4.875846092469285,
+   "z_null": 0.6554582955692912,
+   "z_seq": 7.072421099344484,
+   "rho": 1.0,
+   "z_dir": 4.9775547301093885,
+   "z_flip": 0.8992703164324681,
+   "dir_pairs": 910,
+   "rho_dir": 0.8,
+   "dependence": "SUPPORTED",
+   "oriented": true,
+   "causal": [
+    0.0045,
+    -0.0086,
+    0.0225
+   ],
+   "verdict": "TEST-ONLINE (causal null)"
+  },
+  "ASSISTments 2012\u201313 transition-built": {
+   "n": 27760,
+   "z_rewire": 3.0027686773080147,
+   "z_null": 0.6688067304921125,
+   "z_seq": 4.515964059515273,
+   "rho": 0.6,
+   "z_dir": 0.8777872220772205,
+   "z_flip": -1.150534053051379,
+   "dir_pairs": 3057,
+   "rho_dir": 0.0,
+   "dependence": "WEAK",
+   "oriented": false,
+   "causal": [
+    0.0029,
+    -0.0035,
+    0.0095
+   ],
+   "verdict": "TEST-ONLINE (replication)"
+  }
+ }
+}

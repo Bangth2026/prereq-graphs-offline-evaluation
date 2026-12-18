@@ -1,0 +1,5 @@
+09:26:14 933s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 3 --cond empty --out runs_r39/xes | xes3g5md__f10__s3__empty__steps auc 0.7696 first 0.7793 steps 400 best 200 s 881
+09:26:14 933s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 3 --cond support --out runs_r39/xes | xes3g5md__f10__s3__support__steps auc 0.7707 first 0.7801 steps 400 best 200 s 881
+09:42:00 946s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 4 --cond empty --out runs_r39/xes | xes3g5md__f10__s4__empty__steps auc 0.7672 first 0.7774 steps 375 best 175 s 899
+09:42:01 947s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 4 --cond support --out runs_r39/xes | xes3g5md__f10__s4__support__steps auc 0.7704 first 0.7805 steps 375 best 175 s 901
+ALL DONE

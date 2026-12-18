@@ -1,0 +1,40 @@
+{
+ "tag": "a09",
+ "pairs": 3988,
+ "n_forward": 236,
+ "students": 5081,
+ "pooled": [
+  -0.015,
+  -0.0184,
+  -0.0117
+ ],
+ "forward": [
+  -0.0148,
+  -0.0294,
+  0.001
+ ],
+ "unlinked": [
+  -0.0152,
+  -0.0191,
+  -0.0115
+ ],
+ "fmu": [
+  0.0004,
+  -0.0149,
+  0.0186
+ ],
+ "edge_term": [
+  0.0045,
+  -0.0086,
+  0.0225
+ ],
+ "pooled_loso_range": [
+  -0.016,
+  -0.012
+ ],
+ "causal_split_half_r": 0.067,
+ "judge_vs_causal_crosshalf_r": -0.007,
+ "judge_vs_causal_samehalf_r": 0.318,
+ "judge_split_half_r": 0.026,
+ "slope_causal_on_judge_crosshalf": -0.022
+}

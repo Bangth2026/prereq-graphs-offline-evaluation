@@ -1,0 +1,44 @@
+r30_judge_train.py --data sim_dbe_mix --frac 0.75 --sub 0 --cond empty --save --out /home/claude/kt/runs_r30/judge
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond true_emb --rep 1 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond true_emb --rep 2 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 0 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 1 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 2 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond empty --rep 2 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_empty --rep 0 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_empty --rep 1 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_empty --rep 2 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_empty --rep 3 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_empty --rep 4 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 0 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 1 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 2 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 3 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 4 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 0 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 1 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 2 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 3 --save --out /home/claude/kt/runs_r30/simdec
+r30_controls.py --data sim_dbe_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 4 --save --out /home/claude/kt/runs_r30/simdec
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 0 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 1 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 2 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 3 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 4 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freerev --frac 0.5 --sub 4 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 0 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 1 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 2 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 3 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 4 --cond true_emb --out /home/claude/kt/runs_r30/bkc
+r20_controls.py --data dbe_kt22_bkc_freernd --frac 0.5 --sub 4 --cond true_dp_emb --out /home/claude/kt/runs_r30/bkc

@@ -1,0 +1,13 @@
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_dp_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond empty --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_dp_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_empty --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_dp_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond empty --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_dp_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_empty --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_dp_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1

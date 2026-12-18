@@ -1,0 +1,12 @@
+{
+ "sim_dbe_mix_soft": {
+  "share_all": 0.2651952039165249,
+  "correct_if_unmet": 0.3372027534418022,
+  "correct_if_met": 0.6665503767792352
+ },
+ "sim_rnd_mix": {
+  "share_all": 0.15106673145956453,
+  "correct_if_unmet": 0.4958493307045761,
+  "correct_if_met": 0.6362573099415205
+ }
+}

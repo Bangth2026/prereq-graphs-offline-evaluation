@@ -1,0 +1,29 @@
+run_r39_chain2.sh: line 4:  3272 Segmentation fault         grep -q "ALL DONE" jobs_r39_m2a.txt.log 2> /dev/null
+      4 [main] sleep (20528) child_copy: cygheap read copy failed, 0x0..0x80000F4D0, done 0, windows pid 20528, Win32 error 299
+run_r39_chain2.sh: line 4:  3528 Segmentation fault         sleep 60
+12-14 19:32 m2a done
+12-14 19:33 src/r39_m2.py select rc=1
+12-14 19:33 src/r39_m2.py analyse rc=1
+12-14 19:33 prep_junyi_lowmem.py rc=1
+12-14 20:28 src/r39_tau.py dbe_kt22 0 0.55 rc=0
+12-15 07:49 src/r39_tau.py dbe_kt22 0 0.75 rc=1073807364
+12-15 07:49 src/r39_tau.py dbe_kt22 1 0.55 rc=3221226091
+12-15 10:13 src/r39_runq.py jobs_r39_m2a.txt 2 rc=0
+12-15 10:13 m2a done
+12-15 10:13 src/r39_m2.py select rc=0
+12-15 12:42 src/r39_runq.py jobs_r39_m2b.txt 2 rc=0
+12-15 12:42 src/r39_m2.py analyse rc=0
+12-15 12:43 prep_junyi_lowmem.py rc=0
+12-15 12:49 src/r39_tau.py dbe_kt22 0 0.75 rc=0
+12-15 12:56 src/r39_tau.py dbe_kt22 1 0.55 rc=0
+12-15 13:01 src/r39_tau.py dbe_kt22 1 0.75 rc=0
+12-15 13:43 src/r39_tau.py junyi 0 0.55 rc=0
+12-15 14:18 src/r39_tau.py junyi 0 0.75 rc=0
+12-15 14:41 src/r39_tau.py junyi 1 0.55 rc=0
+12-15 14:57 src/r39_tau.py junyi 1 0.75 rc=0
+12-15 14:58 r20_sim.py world sim_junyi rc=0
+12-15 15:00 r22_sim.py world rc=1
+12-15 15:06 src/r39_runq.py jobs_r39_m5a.txt 2 rc=0
+12-15 15:06 src/r39_simsub.py sim_junyi_mix 0 rc=1
+12-15 15:06 src/r39_simsub.py sim_junyi_mix 1 rc=1
+12-15 15:06 CHAIN2 DONE

@@ -1,0 +1,3 @@
+r33_pykt_gkt.py --data dbe_kt22 --frac 0.5 --sub 0 --cond pykt_auth --rep 0 --bs 64 --out /home/claude/kt/runs_r33/pykt
+r33_pykt_gkt.py --data dbe_kt22 --frac 0.5 --sub 0 --cond pykt_empty --rep 0 --bs 64 --out /home/claude/kt/runs_r33/pykt
+r33_pykt_gkt.py --data dbe_kt22 --frac 0.5 --sub 0 --cond pykt_authdp --rep 0 --bs 64 --out /home/claude/kt/runs_r33/pykt

@@ -1,0 +1,428 @@
+{
+ "corpus": "junyi",
+ "points": 1190,
+ "learners": 400,
+ "next_kc_is_new": 0.08571428571428572,
+ "mean_y_next_new": 0.5490196078431373,
+ "policies": {
+  "target|empty|none": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|empty|auth": {
+   "matched": 0.3333333333333333,
+   "match_rate": 0.00028011204481792715,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": 0.35,
+   "distance_ci": [
+    0.35,
+    0.35
+   ]
+  },
+  "target|map_emb|none": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|map_emb|auth": {
+   "matched": 0.3333333333333333,
+   "match_rate": 0.00028011204481792715,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": 0.35,
+   "distance_ci": [
+    0.35,
+    0.35
+   ]
+  },
+  "target|map_dp_emb|none": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|map_dp_emb|auth": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|anc_empty|none": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|anc_empty|auth": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|anc_map_emb|none": {
+   "matched": 0.1,
+   "match_rate": 8.403361344537815e-05,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": 0.65,
+   "distance_ci": [
+    0.65,
+    0.65
+   ]
+  },
+  "target|anc_map_emb|auth": {
+   "matched": 0.2,
+   "match_rate": 0.0001680672268907563,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": 0.35,
+   "distance_ci": [
+    0.35,
+    0.35
+   ]
+  },
+  "target|anc_map_dp_emb|none": {
+   "matched": 0.2,
+   "match_rate": 0.0001680672268907563,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": 0.35,
+   "distance_ci": [
+    0.35,
+    0.35
+   ]
+  },
+  "target|anc_map_dp_emb|auth": {
+   "matched": 0.2,
+   "match_rate": 0.0001680672268907563,
+   "estimate": 0.5,
+   "lo": 0.0,
+   "hi": 1.0,
+   "distance": 0.15000000000000002,
+   "distance_ci": [
+    0.016666666666666607,
+    0.65
+   ]
+  },
+  "target|reference|none": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|kc_rate": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|easiest": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": NaN,
+   "distance_ci": [
+    NaN,
+    NaN
+   ]
+  },
+  "target|largest_gamma": {
+   "matched": 4.0,
+   "match_rate": 0.0033613445378151263,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": 0.65,
+   "distance_ci": [
+    0.65,
+    0.65
+   ]
+  },
+  "target|random": {
+   "matched": 0.14952019888896695,
+   "match_rate": 0.00012564722595711508,
+   "estimate": 0.548920923255998,
+   "lo": 0.4515162713312955,
+   "hi": 0.6504746629850235,
+   "distance": 0.10107907674400207,
+   "distance_ci": [
+    0.010801273560768205,
+    0.19848372866870426
+   ]
+  },
+  "gain|empty|none": {
+   "matched": 1.6666666666666665,
+   "match_rate": 0.0014005602240896356,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|empty|auth": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|map_emb|none": {
+   "matched": 1.6666666666666665,
+   "match_rate": 0.0014005602240896356,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|map_emb|auth": {
+   "matched": 0.3333333333333333,
+   "match_rate": 0.00028011204481792715,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|map_dp_emb|none": {
+   "matched": 1.6666666666666665,
+   "match_rate": 0.0014005602240896356,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|map_dp_emb|auth": {
+   "matched": 0.3333333333333333,
+   "match_rate": 0.00028011204481792715,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|anc_empty|none": {
+   "matched": 0.1,
+   "match_rate": 8.403361344537815e-05,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|anc_empty|auth": {
+   "matched": 1.4,
+   "match_rate": 0.001176470588235294,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|anc_map_emb|none": {
+   "matched": 0.4,
+   "match_rate": 0.0003361344537815126,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|anc_map_emb|auth": {
+   "matched": 1.1,
+   "match_rate": 0.0009243697478991598,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|anc_map_dp_emb|none": {
+   "matched": 0.1,
+   "match_rate": 8.403361344537815e-05,
+   "estimate": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|anc_map_dp_emb|auth": {
+   "matched": 1.4,
+   "match_rate": 0.001176470588235294,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|reference|none": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|kc_rate": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|easiest": {
+   "matched": 0.0,
+   "match_rate": 0.0,
+   "estimate": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|largest_gamma": {
+   "matched": 4.0,
+   "match_rate": 0.0033613445378151263,
+   "estimate": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "distance": null,
+   "distance_ci": null
+  },
+  "gain|random": {
+   "matched": 0.14952019888896695,
+   "match_rate": 0.00012564722595711508,
+   "estimate": 0.15208492262708995,
+   "lo": 0.024229598115617777,
+   "hi": 0.28683527521539587,
+   "distance": null,
+   "distance_ci": null
+  }
+ },
+ "contrasts": {
+  "target|probe|map_emb|none - empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "target|probe|map_dp_emb|none - empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "target|probe|empty|auth - empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "target|anchored|anc_map_emb|none - anc_empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "target|anchored|anc_map_dp_emb|none - anc_empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "target|anchored|anc_empty|auth - anc_empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "gain|probe|map_emb|none - empty|none": {
+   "effect": -0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "gain|probe|map_dp_emb|none - empty|none": {
+   "effect": -0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "gain|probe|empty|auth - empty|none": {
+   "effect": NaN,
+   "lo": NaN,
+   "hi": NaN
+  },
+  "gain|anchored|anc_map_emb|none - anc_empty|none": {
+   "effect": -0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "gain|anchored|anc_map_dp_emb|none - anc_empty|none": {
+   "effect": -0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "gain|anchored|anc_empty|auth - anc_empty|none": {
+   "effect": 1.0,
+   "lo": 1.0,
+   "hi": 1.0
+  }
+ }
+}

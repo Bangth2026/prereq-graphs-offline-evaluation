@@ -1,0 +1,66 @@
+r33_judge_train.py --data junyi --frac 0.75 --sub 0 --cond map_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data junyi --frac 0.75 --sub 0 --cond map_dp_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 0 --cond expert_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 0 --cond expert_dp_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 0 --cond sym_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data junyi --frac 0.75 --sub 1 --cond empty --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data junyi --frac 0.75 --sub 1 --cond map_emb --save --out /home/claude/kt/runs_r33/judge
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond sym_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond symrw_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond sym_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond symrw_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond sym_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond symrw_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond empty --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_dp_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_empty --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_dp_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond empty --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_dp_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_empty --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_dp_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond empty --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond map_dp_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_empty --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data junyi --frac 0.25 --sub 1 --cond anc_map_dp_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_s1
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond empty --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond expert_dp_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond sym_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 0 --cond symrw_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond empty --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_dp_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond sym_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond symrw_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 2 --cond empty --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 2 --cond expert_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 2 --cond expert_dp_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 2 --cond sym_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 2 --cond symrw_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 3 --cond empty --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 3 --cond expert_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 3 --cond expert_dp_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 3 --cond sym_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 3 --cond symrw_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 4 --cond empty --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 4 --cond expert_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 4 --cond expert_dp_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 4 --cond sym_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 4 --cond symrw_emb --out /home/claude/kt/runs_r33/dbe_pred
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 0 --cond sym_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 0 --cond symrw_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 1 --cond sym_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 1 --cond symrw_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 2 --cond sym_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 2 --cond symrw_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 3 --cond sym_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 3 --cond symrw_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 4 --cond sym_emb --out /home/claude/kt/runs_r33/bkc
+r33_controls.py --data dbe_kt22_bkc_free --frac 0.5 --sub 4 --cond symrw_emb --out /home/claude/kt/runs_r33/bkc

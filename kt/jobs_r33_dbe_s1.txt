@@ -1,0 +1,28 @@
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 1 --cond empty --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 1 --cond expert_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 1 --cond expert_dp_emb --save --out /home/claude/kt/runs_r33/judge
+r33_judge_train.py --data dbe_kt22 --frac 0.51 --sub 1 --cond sym_emb --save --out /home/claude/kt/runs_r33/judge
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond empty --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_dp_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond sym_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond symrw_emb --rep 0 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond empty --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_dp_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond sym_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond symrw_emb --rep 1 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond empty --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r27_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond expert_dp_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond sym_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r33_controls.py --data dbe_kt22 --frac 0.5 --sub 1 --cond symrw_emb --rep 2 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_empty --rep 0 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_auth --rep 0 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_authdp --rep 0 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_empty --rep 1 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_auth --rep 1 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_authdp --rep 1 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_empty --rep 2 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_auth --rep 2 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe
+r32_gkt.py --data dbe_kt22 --frac 0.5 --sub 1 --cond gkt_authdp --rep 2 --bs 64 --save --out /home/claude/kt/runs_r33/dec_dbe

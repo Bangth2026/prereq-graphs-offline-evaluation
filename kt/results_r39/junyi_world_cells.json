@@ -1,0 +1,86 @@
+{
+ "s0": {
+  "cells": 108,
+  "bh": 25,
+  "credited": [
+   [
+    "gain",
+    "anchored",
+    "gate G* - easy (control)",
+    "better"
+   ],
+   [
+    "gain",
+    "anchored",
+    "gate G* - random (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate G* - easy (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate G* - none (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate G* - random (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate oracle - none (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "input G* + gate G* - control",
+    "better"
+   ]
+  ]
+ },
+ "s1": {
+  "cells": 108,
+  "bh": 18,
+  "credited": [
+   [
+    "gain",
+    "probe",
+    "gate G* - easy (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate G* - easy (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate G* - none (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate G* - random (control)",
+    "better"
+   ],
+   [
+    "target",
+    "anchored",
+    "gate oracle - none (control)",
+    "better"
+   ]
+  ]
+ }
+}

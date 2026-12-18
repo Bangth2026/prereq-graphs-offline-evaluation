@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "kt-null-graph-controls: code and run files for null-graph controls in knowledge tracing"
+version: 39.0.1
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/Bangth2026/prereq-graphs-offline-evaluation"
+authors:
+  - family-names: Truong
+    given-names: Hai Bang
+    orcid: "https://orcid.org/0000-0001-5094-3128"
+    affiliation: "Saigon International University"
+preferred-citation:
+  type: article
+  title: "Prerequisite graphs in adaptive practice: what model-based offline evaluation can and cannot show about next-step decisions"
+  authors:
+    - family-names: Truong
+      given-names: Hai Bang
+  notes: "manuscript submitted to Computers & Education"

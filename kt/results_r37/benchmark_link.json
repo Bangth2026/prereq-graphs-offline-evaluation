@@ -1,0 +1,173 @@
+{
+ "n_cases": 39,
+ "positives": 10,
+ "main": {
+  "Co-occurrence": {
+   "tp": 7,
+   "fp": 11,
+   "fn": 3,
+   "tn": 18,
+   "precision": 0.3888888888888889,
+   "recall": 0.7,
+   "specificity": 0.6206896551724138,
+   "bal_acc": 0.6603448275862069,
+   "mcc": 0.28089114581344055
+  },
+  "Unstratified gap": {
+   "tp": 10,
+   "fp": 12,
+   "fn": 0,
+   "tn": 17,
+   "precision": 0.45454545454545453,
+   "recall": 1.0,
+   "specificity": 0.5862068965517241,
+   "bal_acc": 0.7931034482758621,
+   "mcc": 0.5161953896062844
+  },
+  "Stratified, rewired null": {
+   "tp": 10,
+   "fp": 9,
+   "fn": 0,
+   "tn": 20,
+   "precision": 0.5263157894736842,
+   "recall": 1.0,
+   "specificity": 0.6896551724137931,
+   "bal_acc": 0.8448275862068966,
+   "mcc": 0.6024752331287779
+  },
+  "+ sequence null": {
+   "tp": 10,
+   "fp": 9,
+   "fn": 0,
+   "tn": 20,
+   "precision": 0.5263157894736842,
+   "recall": 1.0,
+   "specificity": 0.6896551724137931,
+   "bal_acc": 0.8448275862068966,
+   "mcc": 0.6024752331287779
+  },
+  "+ sign-flip orientation": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 4,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.6,
+   "specificity": 1.0,
+   "bal_acc": 0.8,
+   "mcc": 0.7261354744623948
+  },
+  "GraphAudit (all tiers)": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 2,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.8,
+   "specificity": 1.0,
+   "bal_acc": 0.9,
+   "mcc": 0.8650936924831861
+  }
+ },
+ "sensitivity": {
+  "z=1.282,k=3": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 0,
+   "tn": 28,
+   "precision": 0.9090909090909091,
+   "recall": 1.0,
+   "specificity": 0.9655172413793104,
+   "bal_acc": 0.9827586206896552,
+   "mcc": 0.9368793661451105
+  },
+  "z=1.282,k=4": {
+   "tp": 10,
+   "fp": 1,
+   "fn": 0,
+   "tn": 28,
+   "precision": 0.9090909090909091,
+   "recall": 1.0,
+   "specificity": 0.9655172413793104,
+   "bal_acc": 0.9827586206896552,
+   "mcc": 0.9368793661451105
+  },
+  "z=1.282,k=5": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 2,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.8,
+   "specificity": 1.0,
+   "bal_acc": 0.9,
+   "mcc": 0.8650936924831861
+  },
+  "z=1.645,k=3": {
+   "tp": 9,
+   "fp": 0,
+   "fn": 1,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.9,
+   "specificity": 1.0,
+   "bal_acc": 0.95,
+   "mcc": 0.9327379053088816
+  },
+  "z=1.645,k=4": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 2,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.8,
+   "specificity": 1.0,
+   "bal_acc": 0.9,
+   "mcc": 0.8650936924831861
+  },
+  "z=1.645,k=5": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 2,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.8,
+   "specificity": 1.0,
+   "bal_acc": 0.9,
+   "mcc": 0.8650936924831861
+  },
+  "z=2.326,k=3": {
+   "tp": 8,
+   "fp": 0,
+   "fn": 2,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.8,
+   "specificity": 1.0,
+   "bal_acc": 0.9,
+   "mcc": 0.8650936924831861
+  },
+  "z=2.326,k=4": {
+   "tp": 6,
+   "fp": 0,
+   "fn": 4,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.6,
+   "specificity": 1.0,
+   "bal_acc": 0.8,
+   "mcc": 0.7261354744623948
+  },
+  "z=2.326,k=5": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 5,
+   "tn": 29,
+   "precision": 1.0,
+   "recall": 0.5,
+   "specificity": 1.0,
+   "bal_acc": 0.75,
+   "mcc": 0.6530471562110152
+  }
+ }
+}

@@ -1,0 +1,22 @@
+r29_judge_train.py --data junyi --frac 0.75 --sub 0 --cond empty --save --out /home/claude/kt/runs_r29/judge
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 3 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 3 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 3 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 4 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 4 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 4 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 5 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 5 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 5 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 6 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 6 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 6 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 7 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 7 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 7 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 8 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 8 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 8 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_empty --rep 9 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_emb --rep 9 --save --out /home/claude/kt/runs_r29/dec_anc
+r27_controls.py --data junyi --frac 0.25 --sub 0 --cond anc_map_dp_emb --rep 9 --save --out /home/claude/kt/runs_r29/dec_anc

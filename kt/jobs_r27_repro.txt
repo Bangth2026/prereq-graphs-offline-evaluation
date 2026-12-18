@@ -1,0 +1,2 @@
+r24_controls.py --data junyi --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r27/repro
+r20_controls.py --data dbe_kt22 --frac 0.1 --sub 0 --cond expert_emb --out /home/claude/kt/runs_r27/repro

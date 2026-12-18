@@ -1,0 +1,3 @@
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 1 --cond anc_empty --rep 3 --save --out runs_r39/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 1 --cond anc_true_dp_emb --rep 3 --save --out runs_r39/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 1 --cond anc_true_dp_emb --rep 4 --save --out runs_r39/simdec

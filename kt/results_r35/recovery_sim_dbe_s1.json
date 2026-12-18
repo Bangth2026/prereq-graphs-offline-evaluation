@@ -1,0 +1,69 @@
+{
+ "world": "sim_dbe",
+ "sub": 1,
+ "K": 59,
+ "true_edges": 50,
+ "truth+distractors": {
+  "candidates": 100,
+  "true_in_candidates": 50,
+  "ng_select": {
+   "selected": 0,
+   "tp": 0,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "auc_transition": 0.6022222222222222,
+  "auc_cpg": 0.857283950617284,
+  "auc_stratified_T": 0.8113580246913581,
+  "auc_ng_residual": 0.8202469135802469,
+  "all_candidates": {
+   "selected": 100,
+   "tp": 50,
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.6666666666666666
+  }
+ },
+ "transition": {
+  "candidates": 940,
+  "true_in_candidates": 26,
+  "ng_select": {
+   "selected": 0,
+   "tp": 0,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "auc_transition": 0.5487922908601246,
+  "auc_cpg": 0.8910536946641979,
+  "auc_stratified_T": 0.8697189025416596,
+  "auc_ng_residual": 0.9141137855579868,
+  "all_candidates": {
+   "selected": 940,
+   "tp": 26,
+   "precision": 0.027659574468085105,
+   "recall": 0.52,
+   "f1": 0.052525252525252523
+  }
+ },
+ "random_only": {
+  "candidates": 50,
+  "true_in_candidates": 0,
+  "ng_select": {
+   "selected": 0,
+   "tp": 0,
+   "precision": NaN,
+   "recall": 0.0,
+   "f1": 0.0
+  },
+  "all_candidates": {
+   "selected": 50,
+   "tp": 0,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0
+  }
+ },
+ "seconds": 23.0
+}

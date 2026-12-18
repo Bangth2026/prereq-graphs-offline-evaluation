@@ -1,0 +1,52 @@
+{
+ "algebra05__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/algebra05__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "assist09__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/assist09__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "assist12__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/assist12__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "assist15__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/assist15__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "assist17__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/assist17__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "bridge06__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/bridge06__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "ednet__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/ednet__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "eedi__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/eedi__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "junyi__f10__s1__dp_emb__steps.json": {
+  "archive": "runs_r24/repro/junyi__f10__s1__dp_emb__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ },
+ "statics11__f10__s0__empty__steps.json": {
+  "archive": "runs_r10/repro/statics11__f10__s0__empty__steps.json",
+  "diff_auc": 0.0,
+  "diff_auc_first": 0.0
+ }
+}

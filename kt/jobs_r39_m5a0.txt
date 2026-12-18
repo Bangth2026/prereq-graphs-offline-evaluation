@@ -1,0 +1,25 @@
+r30_judge_train.py --data sim_junyi_mix --frac 0.75 --sub 0 --cond empty --save --out runs_r39/judge
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond empty --rep 0 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond empty --rep 1 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond empty --rep 2 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond true_emb --rep 0 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond true_emb --rep 1 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond true_emb --rep 2 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 0 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 1 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 2 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_empty --rep 0 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_empty --rep 1 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_empty --rep 2 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_empty --rep 3 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_empty --rep 4 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 0 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 1 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 2 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 3 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 4 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 0 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 1 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 2 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 3 --save --out runs_r39/simdec
+r30_controls.py --data sim_junyi_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 4 --save --out runs_r39/simdec

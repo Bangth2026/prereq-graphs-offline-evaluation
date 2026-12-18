@@ -1,0 +1,101 @@
+{
+ "rank_agreement_platform_sim_dbe_mix": {
+  "papfa_0|true|gain": {
+   "spearman": 0.9735547230940569,
+   "n": 84
+  },
+  "papfa_0|true|target": {
+   "spearman": 0.4482940164017414,
+   "n": 84
+  },
+  "papfa_0|true_succ|gain": {
+   "spearman": 0.8700820087070972,
+   "n": 84
+  },
+  "papfa_1|true|gain": {
+   "spearman": -0.6209577807026425,
+   "n": 84
+  },
+  "papfa_1|true|target": {
+   "spearman": 0.4518173534474031,
+   "n": 84
+  },
+  "papfa_1|true_succ|gain": {
+   "spearman": -0.8312240558874152,
+   "n": 84
+  },
+  "neural|true|gain": {
+   "spearman": 0.960271337450643,
+   "n": 84
+  },
+  "neural|true|target": {
+   "spearman": 0.6964057912321554,
+   "n": 84
+  },
+  "neural|true_succ|gain": {
+   "spearman": 0.9664877999392528,
+   "n": 84
+  }
+ },
+ "rank_agreement_platform_sim_pfa_mix": {
+  "papfa_0|true|gain": {
+   "spearman": 0.5617697681482231,
+   "n": 84
+  },
+  "papfa_0|true|target": {
+   "spearman": 0.8283284398096589,
+   "n": 84
+  },
+  "papfa_0|true_succ|gain": {
+   "spearman": 0.8383314771691809,
+   "n": 84
+  },
+  "papfa_1|true|gain": {
+   "spearman": 0.6153082919914954,
+   "n": 84
+  },
+  "papfa_1|true|target": {
+   "spearman": 0.8990786676116229,
+   "n": 84
+  },
+  "papfa_1|true_succ|gain": {
+   "spearman": 0.9375923863521313,
+   "n": 84
+  },
+  "neural|true|gain": {
+   "spearman": 0.7413587121595627,
+   "n": 84
+  },
+  "neural|true|target": {
+   "spearman": 0.26852283081907463,
+   "n": 84
+  },
+  "neural|true_succ|gain": {
+   "spearman": 0.9808646350106309,
+   "n": 84
+  }
+ },
+ "papfa1_mechanism_sim_dbe_mix": {
+  "eta": [
+   0.45266747009250863,
+   -0.11932101888227645
+  ],
+  "successor_share_of_V": 0.5548045877798073,
+  "corr_successor_part_outdegree": -0.9606505125672238,
+  "mean_outdegree_of_choice_alpha1": 0.002,
+  "mean_outdegree_of_choice_alpha0": 5.026,
+  "mean_outdegree": 0.847457627118644
+ },
+ "gate_fallback_junyi": {
+  "points": 1197,
+  "fallback": 0,
+  "share": 0.0,
+  "mean_open_share": 0.11277885420839451
+ },
+ "gate_fallback_dbe_kt22": {
+  "points": 942,
+  "fallback": 0,
+  "share": 0.0,
+  "mean_open_share": 0.2830824230211981
+ }
+}

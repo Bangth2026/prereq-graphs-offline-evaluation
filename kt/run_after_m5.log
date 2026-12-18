@@ -1,0 +1,22 @@
+run_after_m5.sh: line 4:  8247 Bus error                  grep -q "ALL DONE" jobs_r39_m5.txt.log 2> /dev/null
+      3 [main] bash 4140 dofork: child -1 - forked process 21168 died unexpectedly, retry 0, exit code 0xC0000017, errno 11
+run_after_m5.sh: fork: retry: Resource temporarily unavailable
+1107036 [main] bash 4140 dofork: child -1 - forked process 21608 died unexpectedly, retry 0, exit code 0xC0000017, errno 11
+run_after_m5.sh: fork: retry: Resource temporarily unavailable
+3456513 [main] bash 4140 dofork: child -1 - forked process 3564 died unexpectedly, retry 0, exit code 0xC000012D, errno 11
+run_after_m5.sh: fork: retry: Resource temporarily unavailable
+      5 [main] bash (19752) child_copy: cygheap read copy failed, 0x0..0x80000D6A0, done 0, windows pid 19752, Win32 error 299
+1308521575 [main] bash 4140 dofork: child -1 - forked process 19752 died unexpectedly, retry 0, exit code 0xC0000005, errno 11
+run_after_m5.sh: fork: retry: Resource temporarily unavailable
+run_after_m5.sh: line 4: 10975 Bus error                  grep -q "ALL DONE" jobs_r39_m5.txt.log 2> /dev/null
+1310580638 [main] bash 4140 dofork: child -1 - forked process 21388 died unexpectedly, retry 0, exit code 0xC0000017, errno 11
+run_after_m5.sh: fork: retry: Resource temporarily unavailable
+run_after_m5.sh: line 4: 10981 Bus error                  sleep 60
+run_after_m5.sh: line 4: 10982 Bus error                  grep -q "ALL DONE" jobs_r39_m5.txt.log 2> /dev/null
+run_after_m5.sh: line 4: 10983 Bus error                  sleep 60
+run_after_m5.sh: line 4: 10984 Bus error                  grep -q "ALL DONE" jobs_r39_m5.txt.log 2> /dev/null
+run_after_m5.sh: line 4: 10985 Bus error                  sleep 60
+run_after_m5.sh: line 4: 10986 Bus error                  grep -q "ALL DONE" jobs_r39_m5.txt.log 2> /dev/null
+run_after_m5.sh: line 4: 10987 Bus error                  sleep 60
+run_after_m5.sh: line 4: 10988 Bus error                  grep -q "ALL DONE" jobs_r39_m5.txt.log 2> /dev/null
+run_after_m5.sh: line 4: 10989 Bus error                  sleep 60

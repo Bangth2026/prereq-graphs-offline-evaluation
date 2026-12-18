@@ -1,0 +1,10 @@
+17:29:37 785s rc=0 r19_controls.py --data xes3g5m --frac 0.1 --sub 0 --cond support --out runs_r39/xes_repro | xes3g5m__f10__s0__support__steps auc 0.7287 first 0.7369 steps 325 best 125 s 730
+17:40:58 681s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 0 --cond empty --out runs_r39/xes | xes3g5md__f10__s0__empty__steps auc 0.768 first 0.7773 steps 375 best 175 s 646
+17:52:31 692s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 0 --cond support --out runs_r39/xes | xes3g5md__f10__s0__support__steps auc 0.7705 first 0.7805 steps 375 best 175 s 654
+18:29:03 2193s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 1 --cond empty --out runs_r39/xes | xes3g5md__f10__s1__empty__steps auc 0.7685 first 0.7781 steps 375 best 175 s 2149
+19:17:58 2935s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 1 --cond support --out runs_r39/xes | xes3g5md__f10__s1__support__steps auc 0.7687 first 0.7802 steps 325 best 125 s 2807
+20:10:43 3165s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 2 --cond empty --out runs_r39/xes | xes3g5md__f10__s2__empty__steps auc 0.7681 first 0.7775 steps 350 best 150 s 3034
+21:02:58 3135s rc=0 r19_controls.py --data xes3g5md --frac 0.1 --sub 2 --cond support --out runs_r39/xes | xes3g5md__f10__s2__support__steps auc 0.7708 first 0.7806 steps 350 best 150 s 3012
+21:15:11 733s rc=1073807364 r19_controls.py --data xes3g5md --frac 0.1 --sub 3 --cond empty --out runs_r39/xes | ERR 
+21:15:12 1s rc=3221226091 r19_controls.py --data xes3g5md --frac 0.1 --sub 3 --cond support --out runs_r39/xes | ERR 
+21:15:13 1s rc=3221226091 r19_controls.py --data xes3g5md --frac 0.1 --sub 4 --cond empty --out runs_r39/xes | ERR 

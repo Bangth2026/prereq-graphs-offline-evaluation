@@ -1,0 +1,90 @@
+--data junyi --frac 0.1 --sub 1 --cond dp_emb --out /home/claude/kt/runs_r24/repro
+--data junyi --frac 0.1 --sub 2 --cond dp_emb --out /home/claude/kt/runs_r24
+--data junyi --frac 0.1 --sub 3 --cond dp_emb --out /home/claude/kt/runs_r24
+--data junyi --frac 0.1 --sub 4 --cond dp_emb --out /home/claude/kt/runs_r24
+--data xes3g5m1 --frac 0.1 --sub 2 --cond empty --out /home/claude/kt/runs_r24
+--data xes3g5m1 --frac 0.1 --sub 2 --cond support --out /home/claude/kt/runs_r24
+--data xes3g5m1 --frac 0.1 --sub 3 --cond empty --out /home/claude/kt/runs_r24
+--data xes3g5m1 --frac 0.1 --sub 3 --cond support --out /home/claude/kt/runs_r24
+--data xes3g5m1 --frac 0.1 --sub 4 --cond empty --out /home/claude/kt/runs_r24
+--data xes3g5m1 --frac 0.1 --sub 4 --cond support --out /home/claude/kt/runs_r24
+--data assist09 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist09 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist09 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist09 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist12 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist12 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist12 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist12 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist15 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist15 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist15 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist15 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist17 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist17 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist17 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data assist17 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data junyi --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data junyi --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data junyi --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data junyi --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data algebra05 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data algebra05 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data algebra05 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data algebra05 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data eedi --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data eedi --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data eedi --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data eedi --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data ednet --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data ednet --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data ednet --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data ednet --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data bridge06 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data bridge06 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data bridge06 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data bridge06 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data statics11 --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data statics11 --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data statics11 --frac 0.25 --sub 0 --cond support --rep 0 --save --out /home/claude/kt/runs_r24/dec
+--data statics11 --frac 0.25 --sub 0 --cond support --rep 1 --save --out /home/claude/kt/runs_r24/dec
+--data assist09 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data assist09 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data assist12 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data assist12 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data assist15 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data assist15 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data assist17 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data assist17 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data junyi --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data junyi --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data algebra05 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data algebra05 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data eedi --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data eedi --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data ednet --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data ednet --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data bridge06 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data bridge06 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data statics11 --frac 0.1 --sub 0 --cond empty --es_first --out /home/claude/kt/runs_r24
+--data statics11 --frac 0.1 --sub 0 --cond support --es_first --out /home/claude/kt/runs_r24
+--data assist09 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data assist09 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data assist12 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data assist12 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data assist15 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data assist15 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data assist17 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data assist17 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data junyi --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data junyi --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data algebra05 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data algebra05 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data eedi --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data eedi --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data ednet --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data ednet --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data bridge06 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data bridge06 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24
+--data statics11 --frac 0.1 --sub 0 --cond battn --out /home/claude/kt/runs_r24
+--data statics11 --frac 0.1 --sub 0 --cond battn_lr10 --out /home/claude/kt/runs_r24

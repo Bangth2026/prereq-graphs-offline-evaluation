@@ -1,0 +1,167 @@
+r24_controls.py --data algebra05 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data assist09 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data assist12 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data assist15 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data assist17 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data bridge06 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data ednet --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data eedi --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r24_controls.py --data statics11 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/repro
+r25_controls.py --data assist09 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist09 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist12 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist15 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 2 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 2 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 2 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 2 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 3 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 3 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 3 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 3 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 4 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 4 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 4 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data assist17 --frac 0.1 --sub 4 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data junyi --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 2 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 2 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 2 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 2 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 3 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 3 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 3 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 3 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 4 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 4 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 4 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data algebra05 --frac 0.1 --sub 4 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data eedi --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data ednet --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 2 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 2 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 2 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 2 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 3 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 3 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 3 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 3 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 4 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 4 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 4 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data bridge06 --frac 0.1 --sub 4 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 0 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 0 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 0 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 0 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 1 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 1 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 1 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 1 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 2 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 2 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 2 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 2 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 3 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 3 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 3 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 3 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 4 --cond skt_empty --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 4 --cond skt_er --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 4 --cond skt_dp --out /home/claude/kt/runs_r25/skt
+r25_controls.py --data statics11 --frac 0.1 --sub 4 --cond skt_support --out /home/claude/kt/runs_r25/skt
+r25_controls.py --split2 --data algebra05 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data algebra05 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data algebra05 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist09 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist09 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist09 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist12 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist12 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist12 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist15 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist15 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist15 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist17 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist17 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data assist17 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data bridge06 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data bridge06 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data bridge06 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data ednet --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data ednet --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data ednet --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data eedi --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data eedi --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data eedi --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data junyi --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data junyi --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data junyi --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data statics11 --frac 0.1 --sub 0 --cond empty --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data statics11 --frac 0.1 --sub 0 --cond dp_emb --out /home/claude/kt/runs_r25/split2
+r25_controls.py --split2 --data statics11 --frac 0.1 --sub 0 --cond support_emb --out /home/claude/kt/runs_r25/split2

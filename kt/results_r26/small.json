@@ -1,0 +1,160 @@
+{
+ "total|test_auc_first|all10": {
+  "mean": 0.004291416011010652,
+  "lo": 0.0015465426952483699,
+  "hi": 0.007036289326772934,
+  "pos": 9,
+  "corpora": 10,
+  "units": 32
+ },
+ "total|test_auc_first|without_small": {
+  "mean": 0.005438529381734096,
+  "lo": 0.000597143837329746,
+  "hi": 0.010279914926138445,
+  "pos": 5,
+  "corpora": 6,
+  "units": 12
+ },
+ "total|test_auc_first|small_only": {
+  "mean": 0.002570745954925485,
+  "lo": 0.00025460807777322484,
+  "hi": 0.004886883832077745,
+  "pos": 4,
+  "corpora": 4,
+  "units": 20
+ },
+ "total|test_auc|all10": {
+  "mean": 0.002605906488215779,
+  "lo": 0.0008275499895767085,
+  "hi": 0.0043842629868548495,
+  "pos": 9,
+  "corpora": 10,
+  "units": 32
+ },
+ "total|test_auc|without_small": {
+  "mean": 0.002090325113465741,
+  "lo": 0.0003246006844057853,
+  "hi": 0.0038560495425256965,
+  "pos": 5,
+  "corpora": 6,
+  "units": 12
+ },
+ "total|test_auc|small_only": {
+  "mean": 0.003379278550340836,
+  "lo": -0.0022449158485648726,
+  "hi": 0.009003472949246544,
+  "pos": 4,
+  "corpora": 4,
+  "units": 20
+ },
+ "edges|test_auc_first|all10": {
+  "mean": 0.0005597272124779673,
+  "lo": -0.0005671093264566831,
+  "hi": 0.0016865637514126178,
+  "pos": 6,
+  "corpora": 10,
+  "units": 32
+ },
+ "edges|test_auc_first|without_small": {
+  "mean": 0.0001631183647902712,
+  "lo": -0.0011556111592143927,
+  "hi": 0.0014818478887949351,
+  "pos": 3,
+  "corpora": 6,
+  "units": 12
+ },
+ "edges|test_auc_first|small_only": {
+  "mean": 0.0011546404840095115,
+  "lo": -0.002037966275316068,
+  "hi": 0.004347247243335091,
+  "pos": 3,
+  "corpora": 4,
+  "units": 20
+ },
+ "edges|test_auc|all10": {
+  "mean": 0.0010084855759315181,
+  "lo": 0.00016704213159700397,
+  "hi": 0.0018499290202660323,
+  "pos": 9,
+  "corpora": 10,
+  "units": 32
+ },
+ "edges|test_auc|without_small": {
+  "mean": 0.0004249352591762419,
+  "lo": -0.0003635760294579744,
+  "hi": 0.0012134465478104582,
+  "pos": 5,
+  "corpora": 6,
+  "units": 12
+ },
+ "edges|test_auc|small_only": {
+  "mean": 0.0018838110510644324,
+  "lo": -6.968024608060958e-05,
+  "hi": 0.003837302348209474,
+  "pos": 4,
+  "corpora": 4,
+  "units": 20
+ },
+ "edges_10": {
+  "assist09": {
+   "median_edges": 69.5,
+   "min": 59,
+   "max": 80,
+   "train_learners": 172
+  },
+  "assist12": {
+   "median_edges": 244.0,
+   "min": 235,
+   "max": 253,
+   "train_learners": 422
+  },
+  "assist15": {
+   "median_edges": 81.0,
+   "min": 79,
+   "max": 83,
+   "train_learners": 418
+  },
+  "assist17": {
+   "median_edges": 182.0,
+   "min": 158,
+   "max": 220,
+   "train_learners": 115
+  },
+  "junyi": {
+   "median_edges": 145.5,
+   "min": 145,
+   "max": 146,
+   "train_learners": 420
+  },
+  "algebra05": {
+   "median_edges": 94.0,
+   "min": 91,
+   "max": 98,
+   "train_learners": 41
+  },
+  "eedi": {
+   "median_edges": 242.5,
+   "min": 237,
+   "max": 248,
+   "train_learners": 340
+  },
+  "ednet": {
+   "median_edges": 563.5,
+   "min": 540,
+   "max": 587,
+   "train_learners": 416
+  },
+  "bridge06": {
+   "median_edges": 141.0,
+   "min": 112,
+   "max": 152,
+   "train_learners": 77
+  },
+  "statics11": {
+   "median_edges": 42.0,
+   "min": 39,
+   "max": 50,
+   "train_learners": 21
+  }
+ }
+}

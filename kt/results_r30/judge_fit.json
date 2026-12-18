@@ -1,0 +1,24 @@
+{
+ "papfa_0": {
+  "auc_first": 0.7995600934407596,
+  "ll_first": -0.48612652222398667,
+  "auc_all": 0.8064977316386729,
+  "ll_all": -0.3590773454277175,
+  "n_first": 13799
+ },
+ "papfa_1": {
+  "auc_first": 0.8023430341608646,
+  "ll_first": -0.48489769674505456,
+  "auc_all": 0.8069832273202127,
+  "ll_all": -0.35829269876830977,
+  "n_first": 13799
+ },
+ "neural": {
+  "auc_first": 0.8104317760589652,
+  "ll_first": -0.47432069977932273,
+  "auc_all": 0.8120484856960666,
+  "ll_all": -0.350553950080956,
+  "n_first": 12594
+ },
+ "note": "PA-PFA coefficients from results_r26/papfa_map.npz, fitted on every interaction of all Junyi training learners (including the decision models' subsample); the neural judge was trained on the training learners outside that subsample."
+}

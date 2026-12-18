@@ -1,0 +1,11 @@
+r19_controls.py --data xes3g5m --frac 0.1 --sub 0 --cond support --out runs_r39/xes_repro
+r19_controls.py --data xes3g5md --frac 0.1 --sub 0 --cond empty --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 0 --cond support --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 1 --cond empty --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 1 --cond support --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 2 --cond empty --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 2 --cond support --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 3 --cond empty --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 3 --cond support --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 4 --cond empty --out runs_r39/xes
+r19_controls.py --data xes3g5md --frac 0.1 --sub 4 --cond support --out runs_r39/xes

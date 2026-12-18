@@ -1,0 +1,14 @@
+{
+ "sim_rndloc_mix": {
+  "share_all": 0.21033966553791716,
+  "correct_if_unmet": 0.45845861084681255,
+  "correct_if_met": 0.615423467488968,
+  "contrast": 0.15696485664215548
+ },
+ "sim_pfa_mix": {
+  "share_all": 0.4470697825118464,
+  "correct_if_unmet": 0.5193955755258819,
+  "correct_if_met": 0.677983369128256,
+  "contrast": 0.15858779360237407
+ }
+}

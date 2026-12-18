@@ -1,0 +1,120 @@
+r30_judge_train.py --data sim_pfa_mix --frac 0.75 --sub 0 --cond empty --save --out /home/claude/kt/runs_r31/judge
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond empty --rep 0 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond empty --rep 1 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond empty --rep 2 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond true_emb --rep 0 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond true_emb --rep 1 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond true_emb --rep 2 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 0 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 1 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond true_dp_emb --rep 2 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_empty --rep 0 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_empty --rep 1 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_empty --rep 2 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_empty --rep 3 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_empty --rep 4 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 0 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 1 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 2 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 3 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_emb --rep 4 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 0 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 1 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 2 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 3 --save --out /home/claude/kt/runs_r31/simdec
+r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 0 --cond anc_true_dp_emb --rep 4 --save --out /home/claude/kt/runs_r31/simdec
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 0 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 1 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 2 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 3 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 4 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrev --frac 0.1 --sub 4 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 0 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 0 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 1 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 1 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 2 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 2 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 3 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 3 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 4 --cond true_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mixrnd --frac 0.1 --sub 4 --cond true_dp_emb --out /home/claude/kt/runs_r31/orient
+r20_controls.py --data sim_dbe_mix --frac 0.1 --sub 0 --cond true_emb --out /home/claude/kt/runs_r31/repro
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 0 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 1 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 2 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 3 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 4 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 5 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 6 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 7 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 8 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_empty --rep 9 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 0 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 1 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 2 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 3 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 4 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 5 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 6 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 7 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 8 --save --out /home/claude/kt/runs_r31/ancreg
+r31_controls.py --data junyi --frac 0.25 --sub 0 --cond ancreg_map_emb --rep 9 --save --out /home/claude/kt/runs_r31/ancreg
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 4 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 4 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 4 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 5 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 5 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 5 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 6 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 6 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 6 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 7 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 7 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 7 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 8 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 8 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 8 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 9 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 9 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0 --frac 0.1 --sub 9 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 4 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 4 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 4 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 5 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 5 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 5 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 6 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 6 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 6 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 7 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 7 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 7 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 8 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 8 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 8 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 9 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 9 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a0p64 --frac 0.1 --sub 9 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 4 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 4 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 4 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 5 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 5 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 5 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 6 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 6 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 6 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 7 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 7 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 7 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 8 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 8 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 8 --cond empty --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 9 --cond map_emb --out /home/claude/kt/runs_r31/cmpc
+r27_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 9 --cond map_dp_emb --out /home/claude/kt/runs_r31/cmpc
+r24_controls.py --data junyi_c2t_a2p13 --frac 0.1 --sub 9 --cond empty --out /home/claude/kt/runs_r31/cmpc

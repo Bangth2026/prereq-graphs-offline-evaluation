@@ -1,0 +1,4 @@
+10:44:35 6445s rc=0 r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 1 --cond anc_true_dp_emb --rep 4 --save --out runs_r39/simdec | sim_pfa_mix__f25__s1__anc_true_dp_emb__rep4__steps auc 0.7854 first 0.7289 steps 275 best 75 beta {} s 5375
+10:44:35 6445s rc=0 r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 1 --cond anc_true_dp_emb --rep 3 --save --out runs_r39/simdec | sim_pfa_mix__f25__s1__anc_true_dp_emb__rep3__steps auc 0.7894 first 0.7345 steps 275 best 75 beta {} s 5374
+10:44:38 6448s rc=0 r31_controls.py --data sim_pfa_mix --frac 0.25 --sub 1 --cond anc_empty --rep 3 --save --out runs_r39/simdec | sim_pfa_mix__f25__s1__anc_empty__rep3__steps auc 0.7904 first 0.7367 steps 275 best 75 beta {} s 5380
+ALL DONE

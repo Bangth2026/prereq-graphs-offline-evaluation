@@ -1,0 +1,46 @@
+{
+ "log_start": "2012-11-01 11:38:56.489420",
+ "log_first_answer_max": "2015-01-11 12:44:17.011130",
+ "all": {
+  "learners": 6000,
+  "first_attempts": 68808,
+  "with_prerequisites": 56244,
+  "kcs_with_prerequisites": 615,
+  "edges": 809,
+  "share_unattempted": 0.6711827039328639,
+  "share_not_passed": 0.7061197638859256,
+  "share_not_passed_of_all": 0.5771857923497268,
+  "correct_if_unattempted": 0.6206887417218543,
+  "correct_if_attempted": 0.7931761652427815,
+  "correct_if_not_passed": 0.6191615258718368,
+  "correct_if_passed": 0.8173513219190514
+ },
+ "late": {
+  "learners": 5918,
+  "first_attempts": 67708,
+  "with_prerequisites": 55340,
+  "kcs_with_prerequisites": 615,
+  "edges": 809,
+  "share_unattempted": 0.6711420310805927,
+  "share_not_passed": 0.7060715576436574,
+  "share_not_passed_of_all": 0.5770957641637621,
+  "correct_if_unattempted": 0.6212002907837699,
+  "correct_if_attempted": 0.7934501895708556,
+  "correct_if_not_passed": 0.6196703690433536,
+  "correct_if_passed": 0.817594983400959
+ },
+ "root": {
+  "learners": 1446,
+  "first_attempts": 16938,
+  "with_prerequisites": 12139,
+  "kcs_with_prerequisites": 615,
+  "edges": 809,
+  "share_unattempted": 0.6443693879232226,
+  "share_not_passed": 0.6825932943405553,
+  "share_not_passed_of_all": 0.4891958908962097,
+  "correct_if_unattempted": 0.6141651751470212,
+  "correct_if_attempted": 0.7952281677090572,
+  "correct_if_not_passed": 0.6132029930002414,
+  "correct_if_passed": 0.8191019984427719
+ }
+}
