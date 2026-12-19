@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article."
 title: "kt-null-graph-controls: code and run files for null-graph controls in knowledge tracing"
-version: 39.0.2
+version: 39.0.3
 date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/Bangth2026/prereq-graphs-offline-evaluation"

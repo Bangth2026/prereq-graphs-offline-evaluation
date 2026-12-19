@@ -1,0 +1,81 @@
+analysis,family,rule,contrast,judges,resolved,bh,credited
+junyi_s0,probe,gain,input auth - empty,9,6 (6−/0+),2 (2−/0+),no
+junyi_s0,probe,gain,input auth - rewired,9,6 (6−/0+),3 (3−/0+),no
+junyi_s0,probe,gain,gate auth - none (control),9,9 (2−/7+),8 (2−/6+),no
+junyi_s0,probe,gain,gate auth - roots (control),9,0 (0−/0+),0 (0−/0+),no
+junyi_s0,anchored,gain,input auth - empty,9,0 (0−/0+),0 (0−/0+),no
+junyi_s0,anchored,gain,input auth - rewired,9,5 (0−/5+),0 (0−/0+),no
+junyi_s0,anchored,gain,gate auth - none (control),9,7 (1−/6+),6 (1−/5+),no
+junyi_s0,anchored,gain,gate auth - roots (control),9,2 (2−/0+),1 (1−/0+),no
+junyi_s0,probe,target,input auth - empty,9,0 (0−/0+),0 (0−/0+),no
+junyi_s0,probe,target,input auth - rewired,9,4 (4−/0+),0 (0−/0+),no
+junyi_s0,probe,target,gate auth - none (control),9,6 (6−/0+),0 (0−/0+),no
+junyi_s0,probe,target,gate auth - roots (control),9,0 (0−/0+),0 (0−/0+),no
+junyi_s0,anchored,target,input auth - empty,9,0 (0−/0+),0 (0−/0+),no
+junyi_s0,anchored,target,input auth - rewired,9,0 (0−/0+),0 (0−/0+),no
+junyi_s0,anchored,target,gate auth - none (control),9,9 (9−/0+),8 (8−/0+),yes
+junyi_s0,anchored,target,gate auth - roots (control),9,0 (0−/0+),0 (0−/0+),no
+junyi_s1,probe,gain,input auth - empty,8,5 (5−/0+),0 (0−/0+),no
+junyi_s1,probe,gain,input auth - rewired,8,2 (2−/0+),0 (0−/0+),no
+junyi_s1,probe,gain,gate auth - none (control),8,4 (2−/2+),0 (0−/0+),no
+junyi_s1,probe,gain,gate auth - roots (control),8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,anchored,gain,input auth - empty,8,6 (0−/6+),0 (0−/0+),no
+junyi_s1,anchored,gain,input auth - rewired,8,2 (0−/2+),0 (0−/0+),no
+junyi_s1,anchored,gain,gate auth - none (control),8,8 (0−/8+),0 (0−/0+),no
+junyi_s1,anchored,gain,gate auth - roots (control),8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,probe,target,input auth - empty,8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,probe,target,input auth - rewired,8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,probe,target,gate auth - none (control),8,6 (5−/1+),0 (0−/0+),no
+junyi_s1,probe,target,gate auth - roots (control),8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,anchored,target,input auth - empty,8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,anchored,target,input auth - rewired,8,0 (0−/0+),0 (0−/0+),no
+junyi_s1,anchored,target,gate auth - none (control),8,2 (2−/0+),0 (0−/0+),no
+junyi_s1,anchored,target,gate auth - roots (control),8,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,gain,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,gain,input auth - rewired,10,6 (6−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,gain,gate auth - none (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,gain,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,gain,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,gain,input auth - rewired,10,8 (6−/2+),1 (0−/1+),no
+dbe_kt22_s0,sym,gain,gate auth - none (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,gain,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,gkt,gain,input auth - empty,10,6 (0−/6+),6 (0−/6+),no
+dbe_kt22_s0,gkt,gain,input auth - rewired,10,1 (0−/1+),0 (0−/0+),no
+dbe_kt22_s0,gkt,gain,gate auth - none (control),10,10 (0−/10+),5 (0−/5+),no
+dbe_kt22_s0,gkt,gain,gate auth - roots (control),10,5 (5−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,target,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,target,input auth - rewired,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,target,gate auth - none (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,probe,target,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,target,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,target,input auth - rewired,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,target,gate auth - none (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,sym,target,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s0,gkt,target,input auth - empty,10,9 (1−/8+),1 (0−/1+),no
+dbe_kt22_s0,gkt,target,input auth - rewired,10,3 (0−/3+),0 (0−/0+),no
+dbe_kt22_s0,gkt,target,gate auth - none (control),10,7 (0−/7+),7 (0−/7+),yes
+dbe_kt22_s0,gkt,target,gate auth - roots (control),10,6 (4−/2+),0 (0−/0+),no
+dbe_kt22_s1,probe,gain,input auth - empty,10,5 (5−/0+),0 (0−/0+),no
+dbe_kt22_s1,probe,gain,input auth - rewired,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,probe,gain,gate auth - none (control),10,2 (2−/0+),0 (0−/0+),no
+dbe_kt22_s1,probe,gain,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,gain,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,gain,input auth - rewired,10,6 (6−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,gain,gate auth - none (control),10,2 (2−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,gain,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,gkt,gain,input auth - empty,10,9 (1−/8+),7 (0−/7+),yes
+dbe_kt22_s1,gkt,gain,input auth - rewired,10,8 (2−/6+),6 (0−/6+),no
+dbe_kt22_s1,gkt,gain,gate auth - none (control),10,3 (1−/2+),0 (0−/0+),no
+dbe_kt22_s1,gkt,gain,gate auth - roots (control),10,2 (0−/2+),0 (0−/0+),no
+dbe_kt22_s1,probe,target,input auth - empty,10,1 (0−/1+),0 (0−/0+),no
+dbe_kt22_s1,probe,target,input auth - rewired,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,probe,target,gate auth - none (control),10,1 (0−/1+),0 (0−/0+),no
+dbe_kt22_s1,probe,target,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,target,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,target,input auth - rewired,10,8 (8−/0+),0 (0−/0+),no
+dbe_kt22_s1,sym,target,gate auth - none (control),10,1 (0−/1+),0 (0−/0+),no
+dbe_kt22_s1,sym,target,gate auth - roots (control),10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,gkt,target,input auth - empty,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,gkt,target,input auth - rewired,10,0 (0−/0+),0 (0−/0+),no
+dbe_kt22_s1,gkt,target,gate auth - none (control),10,1 (1−/0+),0 (0−/0+),no
+dbe_kt22_s1,gkt,target,gate auth - roots (control),10,1 (0−/1+),0 (0−/0+),no

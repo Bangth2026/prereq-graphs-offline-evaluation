@@ -1,0 +1,1042 @@
+{
+ "per_contrast": {
+  "sim_pfa_mix|gain|probe|input G* - empty": {
+   "df": 2,
+   "share": 0.9656944330596604,
+   "share_ci": [
+    0.8841383838895027,
+    0.999101412138456
+   ],
+   "seeds_needed": 60,
+   "seeds_needed_ci": [
+    18,
+    2284
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|gain|probe|input G* - DP(G*)": {
+   "df": 2,
+   "share": 0.9030612870889723,
+   "share_ci": [
+    0.7163420626084872,
+    0.9972896371740835
+   ],
+   "seeds_needed": 59,
+   "seeds_needed_ci": [
+    20,
+    2085
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|gain|probe|gate G* - none": {
+   "df": 2,
+   "share": 0.7323230995596292,
+   "share_ci": [
+    0.42583091069895374,
+    0.9908307515569212
+   ],
+   "seeds_needed": 5,
+   "seeds_needed_ci": [
+    2,
+    150
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|gain|probe|gate G* - roots": {
+   "df": 2,
+   "share": 0.07501222189024627,
+   "share_ci": [
+    0.02151085068688024,
+    0.7620801337806203
+   ],
+   "seeds_needed": 5,
+   "seeds_needed_ci": [
+    4,
+    36
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|gain|probe|gate G* - random": {
+   "df": 2,
+   "share": 0.6055840358885827,
+   "share_ci": [
+    0.2938962227313882,
+    0.9837780412352525
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    10
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|gain|anchored|input G* - empty": {
+   "df": 4,
+   "share": 0.7518899682882579,
+   "share_ci": [
+    0.521031282884506,
+    0.9615732897826356
+   ],
+   "seeds_needed": 5763,
+   "seeds_needed_ci": [
+    2985,
+    37205
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|gain|anchored|input G* - DP(G*)": {
+   "df": 4,
+   "share": 0.7830822521923335,
+   "share_ci": [
+    0.5644338773596157,
+    0.9675422490194671
+   ],
+   "seeds_needed": 25,
+   "seeds_needed_ci": [
+    13,
+    167
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|gain|anchored|gate G* - none": {
+   "df": 4,
+   "share": 0.22931232506453061,
+   "share_ci": [
+    0.09649929964026609,
+    0.7107238230326258
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|gain|anchored|gate G* - roots": {
+   "df": 4,
+   "share": 0.2016516600555836,
+   "share_ci": [
+    0.08313106022835545,
+    0.675922788089061
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|gain|anchored|gate G* - random": {
+   "df": 4,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|target|probe|input G* - empty": {
+   "df": 2,
+   "share": 0.7859136870758641,
+   "share_ci": [
+    0.49878624424133317,
+    0.9931505572079189
+   ],
+   "seeds_needed": 50,
+   "seeds_needed_ci": [
+    22,
+    1553
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|target|probe|input G* - DP(G*)": {
+   "df": 2,
+   "share": 0.4862987108307108,
+   "share_ci": [
+    0.20421728603101313,
+    0.9739521863648513
+   ],
+   "seeds_needed": 32,
+   "seeds_needed_ci": [
+    21,
+    612
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|target|probe|gate G* - none": {
+   "df": 2,
+   "share": 0.477435692987794,
+   "share_ci": [
+    0.19850867980836656,
+    0.9730362687978699
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    16
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|target|probe|gate G* - roots": {
+   "df": 2,
+   "share": 0.032529461175607476,
+   "share_ci": [
+    0.009032419589334886,
+    0.570455167036431
+   ],
+   "seeds_needed": 13,
+   "seeds_needed_ci": [
+    13,
+    49
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|target|probe|gate G* - random": {
+   "df": 2,
+   "share": 0.1625462942047631,
+   "share_ci": [
+    0.04998637407125811,
+    0.8846115256419118
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    5
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_pfa_mix|target|anchored|input G* - empty": {
+   "df": 4,
+   "share": 0.3385956278592049,
+   "share_ci": [
+    0.15523718443027854,
+    0.8086932427837107
+   ],
+   "seeds_needed": 49,
+   "seeds_needed_ci": [
+    38,
+    173
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|target|anchored|input G* - DP(G*)": {
+   "df": 4,
+   "share": 0.16477885798956526,
+   "share_ci": [
+    0.06613491954995075,
+    0.6196370817257926
+   ],
+   "seeds_needed": 239,
+   "seeds_needed_ci": [
+    214,
+    525
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|target|anchored|gate G* - none": {
+   "df": 4,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|target|anchored|gate G* - roots": {
+   "df": 4,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_pfa_mix|target|anchored|gate G* - random": {
+   "df": 4,
+   "share": 0.1696581342268036,
+   "share_ci": [
+    0.06833221719015335,
+    0.6278602734503851
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    3
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|gain|probe|input G* - empty": {
+   "df": 2,
+   "share": 0.8920102738040873,
+   "share_ci": [
+    0.6912818311101657,
+    0.9969443079557172
+   ],
+   "seeds_needed": 213,
+   "seeds_needed_ci": [
+    75,
+    7528
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|gain|probe|input G* - DP(G*)": {
+   "df": 2,
+   "share": 0.8939551815917514,
+   "share_ci": [
+    0.6956082417490257,
+    0.9970056852935566
+   ],
+   "seeds_needed": 805,
+   "seeds_needed_ci": [
+    281,
+    28479
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|gain|probe|gate G* - none": {
+   "df": 2,
+   "share": 0.5051865888773345,
+   "share_ci": [
+    0.21677235486583415,
+    0.9758021096978714
+   ],
+   "seeds_needed": 3,
+   "seeds_needed_ci": [
+    2,
+    67
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|gain|probe|gate G* - roots": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|gain|probe|gate G* - random": {
+   "df": 2,
+   "share": 0.2486007446610872,
+   "share_ci": [
+    0.08230662571477859,
+    0.9289161486847062
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|gain|anchored|input G* - empty": {
+   "df": 4,
+   "share": 0.9668840757215207,
+   "share_ci": [
+    0.912896184097903,
+    0.9958692815914592
+   ],
+   "seeds_needed": 25,
+   "seeds_needed_ci": [
+    10,
+    197
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|gain|anchored|input G* - DP(G*)": {
+   "df": 4,
+   "share": 0.966957972179568,
+   "share_ci": [
+    0.9130797216869219,
+    0.9958787747604027
+   ],
+   "seeds_needed": 156,
+   "seeds_needed_ci": [
+    59,
+    1244
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|gain|anchored|gate G* - none": {
+   "df": 4,
+   "share": 0.40205395983690845,
+   "share_ci": [
+    0.19443326086629084,
+    0.8473784541854046
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|gain|anchored|gate G* - roots": {
+   "df": 4,
+   "share": 0.2179375501828587,
+   "share_ci": [
+    0.09093522471193222,
+    0.6970679300773155
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|gain|anchored|gate G* - random": {
+   "df": 4,
+   "share": 0.27790563869905854,
+   "share_ci": [
+    0.12138099219277323,
+    0.7606463053888315
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|target|probe|input G* - empty": {
+   "df": 2,
+   "share": 0.4948891951431749,
+   "share_ci": [
+    0.20986046940137693,
+    0.9748101924319995
+   ],
+   "seeds_needed": 37,
+   "seeds_needed_ci": [
+    24,
+    725
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|target|probe|input G* - DP(G*)": {
+   "df": 2,
+   "share": 0.2645205077145137,
+   "share_ci": [
+    0.08883634919508583,
+    0.9342351936901283
+   ],
+   "seeds_needed": 9,
+   "seeds_needed_ci": [
+    8,
+    98
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|target|probe|gate G* - none": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|target|probe|gate G* - roots": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 5,
+   "seeds_needed_ci": [
+    5,
+    5
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|target|probe|gate G* - random": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_dbe_mix|target|anchored|input G* - empty": {
+   "df": 4,
+   "share": 0.3412187009410533,
+   "share_ci": [
+    0.1567764949728089,
+    0.8104953945657656
+   ],
+   "seeds_needed": 11,
+   "seeds_needed_ci": [
+    8,
+    35
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|target|anchored|input G* - DP(G*)": {
+   "df": 4,
+   "share": 0.4114969305362284,
+   "share_ci": [
+    0.20063610196735326,
+    0.852371028936096
+   ],
+   "seeds_needed": 28,
+   "seeds_needed_ci": [
+    21,
+    113
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|target|anchored|gate G* - none": {
+   "df": 4,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|target|anchored|gate G* - roots": {
+   "df": 4,
+   "share": 0.08942261431027917,
+   "share_ci": [
+    0.034051114546077586,
+    0.44778977115476015
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    4
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_dbe_mix|target|anchored|gate G* - random": {
+   "df": 4,
+   "share": 0.195147779519359,
+   "share_ci": [
+    0.08006645610381274,
+    0.6669003081139442
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    2
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|gain|probe|input G* - empty": {
+   "df": 2,
+   "share": 0.9822518962776691,
+   "share_ci": [
+    0.9375114933053437,
+    0.999542747007809
+   ],
+   "seeds_needed": 6,
+   "seeds_needed_ci": [
+    2,
+    211
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|gain|probe|input G* - DP(G*)": {
+   "df": 2,
+   "share": 0.9928505851092413,
+   "share_ci": [
+    0.9741241062770719,
+    0.9998177223013358
+   ],
+   "seeds_needed": 20,
+   "seeds_needed_ci": [
+    6,
+    768
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|gain|probe|gate G* - none": {
+   "df": 2,
+   "share": 0.9309391723803808,
+   "share_ci": [
+    0.7851413714620309,
+    0.9981253436887536
+   ],
+   "seeds_needed": 5,
+   "seeds_needed_ci": [
+    2,
+    176
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|gain|probe|gate G* - roots": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 10,
+   "seeds_needed_ci": [
+    10,
+    10
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|gain|probe|gate G* - random": {
+   "df": 2,
+   "share": 0.8652206630373309,
+   "share_ci": [
+    0.6350684380649644,
+    0.9960716235160022
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    48
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|gain|anchored|input G* - empty": {
+   "df": 4,
+   "share": 0.9074084290742037,
+   "share_ci": [
+    0.778656063493994,
+    0.9877933769444102
+   ],
+   "seeds_needed": 20,
+   "seeds_needed_ci": [
+    9,
+    146
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|gain|anchored|input G* - DP(G*)": {
+   "df": 4,
+   "share": 0.8599958533888654,
+   "share_ci": [
+    0.6879843306548126,
+    0.9806657936713946
+   ],
+   "seeds_needed": 84,
+   "seeds_needed_ci": [
+    38,
+    604
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|gain|anchored|gate G* - none": {
+   "df": 4,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 40,
+   "seeds_needed_ci": [
+    40,
+    40
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|gain|anchored|gate G* - roots": {
+   "df": 4,
+   "share": null,
+   "share_ci": [
+    NaN,
+    NaN
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|gain|anchored|gate G* - random": {
+   "df": 4,
+   "share": 0.3961019262279852,
+   "share_ci": [
+    0.1905752412547299,
+    0.8441408244621823
+   ],
+   "seeds_needed": 2,
+   "seeds_needed_ci": [
+    2,
+    3
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|target|probe|input G* - empty": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 86,
+   "seeds_needed_ci": [
+    86,
+    86
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|target|probe|input G* - DP(G*)": {
+   "df": 2,
+   "share": 0.30816973093206246,
+   "share_ci": [
+    0.10774230409030752,
+    0.9462191789037766
+   ],
+   "seeds_needed": 302,
+   "seeds_needed_ci": [
+    234,
+    3874
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|target|probe|gate G* - none": {
+   "df": 2,
+   "share": 0.7083907855702674,
+   "share_ci": [
+    0.3970573294131066,
+    0.9896854184732881
+   ],
+   "seeds_needed": 15,
+   "seeds_needed_ci": [
+    8,
+    424
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|target|probe|gate G* - roots": {
+   "df": 2,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": 11,
+   "seeds_needed_ci": [
+    11,
+    11
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|target|probe|gate G* - random": {
+   "df": 2,
+   "share": 0.3517705814583328,
+   "share_ci": [
+    0.12824250853769267,
+    0.955424944008447
+   ],
+   "seeds_needed": 52,
+   "seeds_needed_ci": [
+    39,
+    752
+   ],
+   "variance_multiplier_ci": [
+    0.2710850306818169,
+    39.49789020520721
+   ]
+  },
+  "sim_junyi_mix|target|anchored|input G* - empty": {
+   "df": 4,
+   "share": 0.2364900779618884,
+   "share_ci": [
+    0.10005958115320006,
+    0.7189138758085978
+   ],
+   "seeds_needed": 37,
+   "seeds_needed_ci": [
+    32,
+    100
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|target|anchored|input G* - DP(G*)": {
+   "df": 4,
+   "share": 0.24095345790627512,
+   "share_ci": [
+    0.10229302894655626,
+    0.7238502050475902
+   ],
+   "seeds_needed": 37,
+   "seeds_needed_ci": [
+    31,
+    101
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|target|anchored|gate G* - none": {
+   "df": 4,
+   "share": 0.6728049794159777,
+   "share_ci": [
+    0.42466698079745036,
+    0.9443807177339014
+   ],
+   "seeds_needed": 7,
+   "seeds_needed_ci": [
+    4,
+    42
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|target|anchored|gate G* - roots": {
+   "df": 4,
+   "share": 0.0,
+   "share_ci": [
+    0.0,
+    0.0
+   ],
+   "seeds_needed": null,
+   "seeds_needed_ci": [
+    Infinity,
+    Infinity
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  },
+  "sim_junyi_mix|target|anchored|gate G* - random": {
+   "df": 4,
+   "share": 0.6637395362129228,
+   "share_ci": [
+    0.4147072948929586,
+    0.9421932078830285
+   ],
+   "seeds_needed": 13,
+   "seeds_needed_ci": [
+    6,
+    84
+   ],
+   "variance_multiplier_ci": [
+    0.3589605184087298,
+    8.257321982142676
+   ]
+  }
+ },
+ "over_contrasts": {
+  "median_share_input": [
+   0.6565441256219227,
+   0.4899181489377513,
+   0.7808153166667994
+  ],
+  "median_share_gate": [
+   0.1118053763381632,
+   0.053637421824424256,
+   0.19497012949805795
+  ],
+  "median_seeds_input": [
+   38.5,
+   30.9875,
+   52.0
+  ],
+  "share_input_gt_gate": 1.0
+ }
+}
