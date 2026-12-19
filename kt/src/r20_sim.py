@@ -72,7 +72,7 @@ def build_world(name, seed=20):
         names = [None] * K
         for k, n in df[['kc', 'kc_name']].drop_duplicates('kc').itertuples(index=False): names[k] = n
         G = np.load(f'{ROOT}/graphs_r19/assist09__g100.npz')['A'][:K, :K] > 0; S = G | G.T
-    elif name == 'sim_junyi':   # release 39.0.0: a world of Junyi's size on the published Junyi map (691 KCs)
+    elif name == 'sim_junyi':   # release 39.0.0: a world of Junyi's size on the published Junyi map (K from data/junyi.parquet: 693 exercises, 686 of them on the map)
         from r14_controls import junyi_map
         df = pd.read_parquet(f'{DATA}/junyi.parquet'); rank, K = rank_of(df)
         names = [None] * K
